@@ -93,6 +93,33 @@ def regional_epg():
     except Exception as e:
         return {"status": "error", "error": str(e)[:200]}
 
+def alternate_epg():
+    data, mime = fetch(CONFIG["epg"]["alternate"]["url"], 24_000_000)
+    if data.startswith(b"\x1f\x8b"):
+        with gzip.GzipFile(fileobj=io.BytesIO(data)) as gz:
+            data = gz.read(150_000_001)
+    if len(data) > 150_000_000:
+        raise ValueError("XML too large")
+    root = ET.fromstring(data)
+    if root.tag != "tv":
+        raise ValueError("not XMLTV")
+    ids = {x.get("id"): [n.text for n in x.findall("display-name")] for x in root.findall("channel")}
+    counts = collections.Counter()
+    last_stop = {}
+    for p in root.findall("programme"):
+        key = p.get("channel")
+        counts[key] += 1
+        stop = p.get("stop", "")
+        if stop:
+            last_stop[key] = max(last_stop.get(key, stop), stop)
+    return {"status": "parsed", "mime": mime, "channels": [
+        {"name": c["name"], "id": c["epg_alternate_mapping"]["id"],
+         "display_names": ids.get(c["epg_alternate_mapping"]["id"], []),
+         "programmes": counts[c["epg_alternate_mapping"]["id"]],
+         "last_stop": last_stop.get(c["epg_alternate_mapping"]["id"])}
+        for c in CONFIG["channels"] if c.get("epg_alternate_mapping")
+    ]}
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--epg", action="store_true")
@@ -109,6 +136,11 @@ def main():
         result["epg"] = {"status": "skipped_weekly_limit"}
     if args.epg:
         result["regional_epg"] = regional_epg()
+    if args.epg and CONFIG["epg"].get("alternate"):
+        try:
+            result["alternate_epg"] = alternate_epg()
+        except Exception as e:
+            result["alternate_epg"] = {"status": "error", "error": str(e)[:200]}
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=2))

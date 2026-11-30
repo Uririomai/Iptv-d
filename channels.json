@@ -1325,7 +1325,7 @@
       "position": 20,
       "name": "Матч ТВ",
       "id": "match-tv",
-      "logo": null,
+      "logo": "https://epg.iptvx.one/picons/match-tv.png",
       "status": "android_video_played",
       "official_page": "https://matchtv.ru/video/channel/matchtv",
       "notes": "Сторонний кандидат из Free-TV/IPTV: https://streaming.televizor-24-tochka.ru/live/6.m3u8 ; происхождение, доступность и права не подтверждены; не включать автоматически.; официальная страница https://matchtv.ru/video/channel/matchtv. Не проверять сторонний источник до установления правомерности доступа. Ngenix candidate confirmed on Android; official logo candidate stored separately.",
@@ -1363,31 +1363,46 @@
       "epg_aliases": [
         "Матч ТВ",
         "Матч!",
-        "Матч ТВ HD"
+        "Матч ТВ HD",
+        "МАТЧ!"
       ],
       "epg_mapping": {
         "id": "189",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
-        "notes": "Name match; actual programme and timezone need validation"
+        "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
       "logo_candidate": {
         "url": "https://promo.matchtv.ru/img/brandbook/logo-match.svg",
         "page": "https://promo.matchtv.ru/brandbook",
         "status": "not_verified_on_player",
         "notes": "Official SVG; PNG or verified SVG support required before use."
-      }
+      },
+      "logo_check": {
+        "status": "candidate",
+        "date": "2026-11-30",
+        "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+        "notes": "Logo selected by channel name; device display not yet verified."
+      },
+      "epg_alternate_mapping": {
+        "id": "match-tv",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "candidate",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+      },
+      "metadata_status": "logo_and_epg_id_configured"
     },
     {
       "name": "RTД (документальный)",
       "id": "rtd-ru",
       "group": "Документальные",
-      "logo": null,
+      "logo": "https://iptvx.one/picons/rt-doc.png",
       "epg_aliases": [
         "RTД",
         "RT Д",
-        "RTД (документальный)"
+        "RTД (документальный)",
+        "Russia Today Documentary HD"
       ],
       "status": "android_video_played",
       "sources": [
@@ -1409,15 +1424,34 @@
         }
       ],
       "original_target_position": 13,
-      "metadata_status": "pending",
+      "metadata_status": "logo_and_epg_id_configured",
       "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
-      "position": 21
+      "position": 21,
+      "logo_check": {
+        "status": "candidate",
+        "date": "2026-11-30",
+        "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+        "notes": "Logo selected by channel name; device display not yet verified."
+      },
+      "epg_mapping": {
+        "id": "493",
+        "status": "candidate",
+        "date": "2026-11-30",
+        "source": "epg.today",
+        "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
+      },
+      "epg_alternate_mapping": {
+        "id": "rtd-ru",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "candidate",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+      }
     },
     {
       "name": "Смотрим 100% Горького",
       "id": "smotrim-gorkogo",
       "group": "Советское кино",
-      "logo": null,
+      "logo": "https://epg.iptvx.one/picons/smotrim-100-gorkogo.png",
       "epg_aliases": [
         "Смотрим 100% Горького",
         "100% Горького"
@@ -1442,15 +1476,27 @@
         }
       ],
       "original_target_position": 14,
-      "metadata_status": "pending",
+      "metadata_status": "logo_configured_epg_pending",
       "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
-      "position": 22
+      "position": 22,
+      "logo_check": {
+        "status": "candidate",
+        "date": "2026-11-30",
+        "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+        "notes": "Logo selected by channel name; device display not yet verified."
+      },
+      "epg_alternate_mapping": {
+        "id": "smotrim-100-gorkogo",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "candidate",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+      }
     },
     {
       "name": "Смотрим 100% Классика",
       "id": "smotrim-klassika",
       "group": "Советское кино",
-      "logo": null,
+      "logo": "https://iptvx.one/picons/smotrim-100-klassika.png",
       "epg_aliases": [
         "Смотрим 100% Классика",
         "100% Классика"
@@ -1475,19 +1521,32 @@
         }
       ],
       "original_target_position": 14,
-      "metadata_status": "pending",
+      "metadata_status": "logo_configured_epg_pending",
       "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
-      "position": 23
+      "position": 23,
+      "logo_check": {
+        "status": "candidate",
+        "date": "2026-11-30",
+        "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+        "notes": "Logo selected by channel name; device display not yet verified."
+      },
+      "epg_alternate_mapping": {
+        "id": "smotrim-100-klassika",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "candidate",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+      }
     },
     {
       "name": "Нано ТВ HD",
       "id": "nano-tv",
       "group": "Наука и образование",
-      "logo": null,
+      "logo": "https://i.imgur.com/8xdU3Ry.png",
       "epg_aliases": [
         "Нано ТВ HD",
         "Нано ТВ",
-        "Нано"
+        "Нано",
+        "NANO HD"
       ],
       "status": "android_video_played",
       "sources": [
@@ -1509,15 +1568,34 @@
         }
       ],
       "original_target_position": 16,
-      "metadata_status": "pending",
+      "metadata_status": "logo_and_epg_id_configured",
       "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
-      "position": 24
+      "position": 24,
+      "logo_check": {
+        "status": "candidate",
+        "date": "2026-11-30",
+        "provenance": "https://github.com/kilirushi/iptv/blob/master/cate/documentary.m3u",
+        "notes": "Logo selected by channel name; device display not yet verified."
+      },
+      "epg_mapping": {
+        "id": "285",
+        "status": "candidate",
+        "date": "2026-11-30",
+        "source": "epg.today",
+        "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
+      },
+      "epg_alternate_mapping": {
+        "id": "nano-hd",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "candidate",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+      }
     },
     {
       "name": "Просвещение",
       "id": "prosveshchenie",
       "group": "Наука и образование",
-      "logo": null,
+      "logo": "https://epg.iptvx.one/picons/prosveschenie.png",
       "epg_aliases": [
         "Просвещение"
       ],
@@ -1541,15 +1619,34 @@
         }
       ],
       "original_target_position": 16,
-      "metadata_status": "pending",
+      "metadata_status": "logo_and_epg_id_configured",
       "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
-      "position": 25
+      "position": 25,
+      "logo_check": {
+        "status": "candidate",
+        "date": "2026-11-30",
+        "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+        "notes": "Logo selected by channel name; device display not yet verified."
+      },
+      "epg_mapping": {
+        "id": "344",
+        "status": "candidate",
+        "date": "2026-11-30",
+        "source": "epg.today",
+        "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
+      },
+      "epg_alternate_mapping": {
+        "id": "prosveschenie",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "candidate",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+      }
     },
     {
       "name": "Смотрим 100% Факты",
       "id": "smotrim-fakty",
       "group": "Наука и образование",
-      "logo": null,
+      "logo": "https://epg.iptvx.one/picons/smotrim-100-fakty.png",
       "epg_aliases": [
         "Смотрим 100% Факты",
         "100% Факты"
@@ -1574,15 +1671,27 @@
         }
       ],
       "original_target_position": 17,
-      "metadata_status": "pending",
+      "metadata_status": "logo_configured_epg_pending",
       "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
-      "position": 26
+      "position": 26,
+      "logo_check": {
+        "status": "candidate",
+        "date": "2026-11-30",
+        "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+        "notes": "Logo selected by channel name; device display not yet verified."
+      },
+      "epg_alternate_mapping": {
+        "id": "smotrim-100-fakty",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "candidate",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+      }
     },
     {
       "name": "Неизвестная Россия",
       "id": "unknown-russia",
       "group": "История и культура",
-      "logo": null,
+      "logo": "https://iptvx.one/picons/neizvestnaya-rosia.png",
       "epg_aliases": [
         "Неизвестная Россия"
       ],
@@ -1606,15 +1715,27 @@
         }
       ],
       "original_target_position": 17,
-      "metadata_status": "pending",
+      "metadata_status": "logo_configured_epg_pending",
       "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
-      "position": 27
+      "position": 27,
+      "logo_check": {
+        "status": "candidate",
+        "date": "2026-11-30",
+        "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+        "notes": "Logo selected by channel name; device display not yet verified."
+      },
+      "epg_alternate_mapping": {
+        "id": "neizvestnaya-rosia",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "candidate",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+      }
     },
     {
       "name": "Большая Азия",
       "id": "big-asia",
       "group": "История и культура",
-      "logo": null,
+      "logo": "https://iptvx.one/picons/bolshaya-azia.png",
       "epg_aliases": [
         "Большая Азия"
       ],
@@ -1638,16 +1759,35 @@
         }
       ],
       "original_target_position": 17,
-      "metadata_status": "pending",
+      "metadata_status": "logo_and_epg_id_configured",
       "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
-      "position": 28
+      "position": 28,
+      "logo_check": {
+        "status": "candidate",
+        "date": "2026-11-30",
+        "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+        "notes": "Logo selected by channel name; device display not yet verified."
+      },
+      "epg_mapping": {
+        "id": "291",
+        "status": "candidate",
+        "date": "2026-11-30",
+        "source": "epg.today",
+        "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
+      },
+      "epg_alternate_mapping": {
+        "id": "bolshaya-azia",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "candidate",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+      }
     },
     {
       "position": 29,
       "name": "Советское кино",
       "id": "sovetskoe-kino",
       "group": "Советское кино",
-      "logo": null,
+      "logo": "https://iptvx.one/picons/sovkino.png",
       "status": "android_video_played",
       "sources": [
         {
@@ -1676,15 +1816,34 @@
         "Советское кино"
       ],
       "original_target_position": 14,
-      "metadata_status": "pending",
-      "notes": "Confirmed Android; separate thematic channel."
+      "metadata_status": "logo_and_epg_id_configured",
+      "notes": "Confirmed Android; separate thematic channel.",
+      "logo_check": {
+        "status": "candidate",
+        "date": "2026-11-30",
+        "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+        "notes": "Logo selected by channel name; device display not yet verified."
+      },
+      "epg_mapping": {
+        "id": "71",
+        "status": "candidate",
+        "date": "2026-11-30",
+        "source": "epg.today",
+        "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
+      },
+      "epg_alternate_mapping": {
+        "id": "sovkino",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "candidate",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+      }
     },
     {
       "position": 30,
       "name": "Неизвестная планета",
       "id": "neizvestnaya-planeta",
       "group": "Природа и путешествия",
-      "logo": null,
+      "logo": "https://iptvx.one/picons/neizvestnaya-planeta.png",
       "status": "android_video_played",
       "sources": [
         {
@@ -1710,11 +1869,31 @@
         }
       ],
       "epg_aliases": [
-        "Неизвестная планета"
+        "Неизвестная планета",
+        "Неизвестная Планета"
       ],
       "original_target_position": 18,
-      "metadata_status": "pending",
-      "notes": "Confirmed Android; separate thematic channel."
+      "metadata_status": "logo_and_epg_id_configured",
+      "notes": "Confirmed Android; separate thematic channel.",
+      "logo_check": {
+        "status": "candidate",
+        "date": "2026-11-30",
+        "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+        "notes": "Logo selected by channel name; device display not yet verified."
+      },
+      "epg_mapping": {
+        "id": "505",
+        "status": "candidate",
+        "date": "2026-11-30",
+        "source": "epg.today",
+        "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
+      },
+      "epg_alternate_mapping": {
+        "id": "neizvestnaya-planeta",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "candidate",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+      }
     }
   ],
   "epg": {
@@ -1729,6 +1908,19 @@
       "platform": "Android",
       "date": "2026-11-30",
       "result": "EPG displayed in main v0.4.1 and diagnostic playlist; individual programme alignment not verified"
+    },
+    "alternate": {
+      "url": "https://epgx.net/epg.xml.gz",
+      "status": "candidate",
+      "source_page": "https://epg.iptvx.one/id/prosveschenie",
+      "notes": "IPTVX announces migration to epgx; free feed coverage and player compatibility not yet verified."
+    },
+    "last_metadata_report": {
+      "date": "2026-11-30",
+      "user_report": "No logos or EPG from Match TV through final channel",
+      "scope": "11 channels",
+      "primary_guide_ids_configured": 7,
+      "remaining_guide_ids": 4
     }
   },
   "playlist_format": "extended_xmltv",
