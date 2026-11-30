@@ -45,8 +45,8 @@
         },
         {
           "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_1TV_7/variant.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "rejected",
+          "probe": false,
           "verification": "sample_decoded",
           "provenance": "https://github.com/twixoffltdco/livetv; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions",
           "http_status": 200,
@@ -57,7 +57,13 @@
           "decoded_video_frames": 100,
           "decoded_audio_frames": 187,
           "last_checked_run": 46479197941,
-          "notes": "Unusual reported dimensions; actual live channel identity, access permission and Android playback unverified."
+          "notes": "Unusual reported dimensions; actual live channel identity, access permission and Android playback unverified. Android stream error.",
+          "device_test": {
+            "platform": "Android",
+            "date": "2026-11-30",
+            "result": "playback_failed",
+            "evidence": "user report v0.4.3; no Samsung test"
+          }
         }
       ],
       "status": "android_playback_failed",
@@ -244,7 +250,7 @@
       "sources": [
         {
           "url": "https://streaming.televizor-24-tochka.ru/live/14.m3u8",
-          "role": "primary",
+          "role": "previous",
           "verification": "manifest_http_error",
           "provenance": "v0.1; authorization and playback not independently verified",
           "last_checked": "2026-11-30T17:28:47Z",
@@ -276,7 +282,7 @@
         },
         {
           "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8",
-          "role": "candidate",
+          "role": "primary",
           "probe": true,
           "verification": "sample_decoded",
           "provenance": "https://github.com/MaximKiselev/iptv/blob/main/playlist.m3u; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions",
@@ -288,10 +294,16 @@
           "decoded_video_frames": 100,
           "decoded_audio_frames": 187,
           "last_checked_run": 46479197941,
-          "notes": "Unusual reported dimensions; actual live channel identity, access permission and Android playback unverified."
+          "notes": "Unusual reported dimensions; actual live channel identity, access permission and Android playback unverified.",
+          "device_test": {
+            "platform": "Android",
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.4.3; no Samsung test"
+          }
         }
       ],
-      "status": "android_playback_failed",
+      "status": "android_video_played",
       "notes": "",
       "epg_aliases": [
         "РЕН ТВ",
@@ -826,9 +838,9 @@
       "name": "Матч ТВ",
       "id": "match-tv",
       "logo": null,
-      "status": "source_pending",
+      "status": "android_video_played",
       "official_page": "https://matchtv.ru/video/channel/matchtv",
-      "notes": "Сторонний кандидат из Free-TV/IPTV: https://streaming.televizor-24-tochka.ru/live/6.m3u8 ; происхождение, доступность и права не подтверждены; не включать автоматически.; официальная страница https://matchtv.ru/video/channel/matchtv. Не проверять сторонний источник до установления правомерности доступа.",
+      "notes": "Сторонний кандидат из Free-TV/IPTV: https://streaming.televizor-24-tochka.ru/live/6.m3u8 ; происхождение, доступность и права не подтверждены; не включать автоматически.; официальная страница https://matchtv.ru/video/channel/matchtv. Не проверять сторонний источник до установления правомерности доступа. Ngenix candidate confirmed on Android; official logo candidate stored separately.",
       "sources": [
         {
           "url": "https://streaming.televizor-24-tochka.ru/live/6.m3u8",
@@ -839,7 +851,7 @@
         },
         {
           "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8",
-          "role": "candidate",
+          "role": "primary",
           "probe": true,
           "verification": "sample_decoded",
           "provenance": "https://github.com/misukex/iptv-checker/blob/main/channels.m3u; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions",
@@ -851,7 +863,13 @@
           "decoded_video_frames": 100,
           "decoded_audio_frames": 187,
           "last_checked_run": 46479197941,
-          "notes": "Unusual reported dimensions; actual live channel identity, access permission and Android playback unverified."
+          "notes": "Unusual reported dimensions; actual live channel identity, access permission and Android playback unverified.",
+          "device_test": {
+            "platform": "Android",
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.4.3; no Samsung test"
+          }
         }
       ],
       "epg_aliases": [
@@ -865,6 +883,12 @@
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
+      },
+      "logo_candidate": {
+        "url": "https://promo.matchtv.ru/img/brandbook/logo-match.svg",
+        "page": "https://promo.matchtv.ru/brandbook",
+        "status": "not_verified_on_player",
+        "notes": "Official SVG; PNG or verified SVG support required before use."
       }
     }
   ],
