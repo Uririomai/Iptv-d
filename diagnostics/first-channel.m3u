@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1,Первый канал — тест HLS
+http://hls.cn.ru/streaming/1kanal/tvrec/playlist.m3u8

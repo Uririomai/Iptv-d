@@ -12,14 +12,20 @@ cfg = json.loads((root / "channels.json").read_text(encoding="utf-8"))
 channels = cfg["channels"]
 assert [c["position"] for c in channels] == list(range(1, 21))
 assert len({c["id"] for c in channels}) == 20
-lines = ["#EXTM3U"]
+mode = cfg.get("playlist_format", "extended")
+lines = ['#EXTM3U url-tvg="' + cfg["epg"]["url"] + '"' if mode == "extended_xmltv" else "#EXTM3U"]
 for c in channels:
     primary = [s for s in c["sources"] if s["role"] == "primary"]
     assert len(primary) <= 1
     if not primary:
         continue
     line = '#EXTINF:-1'
-    if cfg.get("playlist_format", "extended") == "extended":
+    if mode == "extended_xmltv":
+        if c.get("epg_mapping"):
+            line += ' tvg-id="' + c["epg_mapping"]["id"] + '"'
+        if c["logo"]:
+            line += ' tvg-logo="' + c["logo"] + '"'
+    elif mode == "extended":
         line += ' tvg-id="' + c["id"] + '"'
         if c["logo"]:
             line += ' tvg-logo="' + c["logo"] + '"'

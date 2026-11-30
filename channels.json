@@ -27,8 +27,15 @@
           "url": "http://hls.cn.ru/streaming/1kanal/tvrec/playlist.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
-          "provenance": "https://peers.tv/files/2163/ — provider's published M3U format example; actual live access and identity unverified"
+          "verification": "video_only_sample",
+          "provenance": "https://peers.tv/files/2163/ — provider's published M3U format example; actual live access and identity unverified",
+          "last_checked": "2026-11-30T17:48:04Z",
+          "http_status": 200,
+          "video_codec": "h264",
+          "width": 720,
+          "max_height": 576,
+          "decoded_video_frames": 97,
+          "decoded_audio_frames": 0
         }
       ],
       "status": "android_playback_failed",
@@ -234,14 +241,16 @@
           "verification": "manifest_http_error",
           "provenance": "https://mksdv.ru/tv.php (listed HTTP URL; HTTPS variant is untested); broadcaster-labelled CDN, authorization not independently verified",
           "http_status": 503,
-          "last_checked": "2026-11-30T17:43:53Z"
+          "last_checked": "2026-11-30T17:48:04Z"
         },
         {
           "url": "http://ad-hls-rentv.cdnvideo.ru/ren/smil:ren.smil/chunklist_b1024000.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
-          "provenance": "Public HTTP variant listed in original source documentation; no headers/tokens or access bypass; actual availability and identity unverified"
+          "verification": "manifest_http_error",
+          "provenance": "Public HTTP variant listed in original source documentation; no headers/tokens or access bypass; actual availability and identity unverified",
+          "http_status": 503,
+          "last_checked": "2026-11-30T17:48:04Z"
         }
       ],
       "status": "android_playback_failed",
@@ -800,12 +809,22 @@
   ],
   "epg": {
     "url": "https://epg.today/free/rucis.xml.gz",
-    "status": "candidate_ids_found",
+    "status": "device_display_confirmed_mapping_partial",
     "refresh": "weekly",
     "timezone": "source UTC; use Asia/Yekaterinburg on player; no global tvg-shift",
     "source_page": "https://epg.today/free?lang=ru",
     "checked_at": "2026-11-30",
-    "notes": "XMLTV parsed in Actions run 46474185586; missing exact name candidates for First, OTV and RT. Do not assign other regional schedules. No global shift."
+    "notes": "XMLTV parsed in Actions run 46474185586; missing exact name candidates for First, OTV and RT. Do not assign other regional schedules. No global shift.",
+    "device_test": {
+      "platform": "Android",
+      "date": "2026-11-30",
+      "result": "EPG displayed in diagnostic playlist; individual programme alignment not verified"
+    }
   },
-  "playlist_format": "minimal"
+  "playlist_format": "extended_xmltv",
+  "logo_device_test": {
+    "platform": "Android",
+    "date": "2026-11-30",
+    "result": "logos displayed in diagnostic playlist; each logo identity not verified"
+  }
 }

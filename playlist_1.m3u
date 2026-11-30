@@ -1,27 +1,27 @@
-#EXTM3U
-#EXTINF:-1,Первый канал
+#EXTM3U url-tvg="https://epg.today/free/rucis.xml.gz"
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1IqCGe9.png",Первый канал
 https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
-#EXTINF:-1,Россия 1
+#EXTINF:-1 tvg-id="438" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png",Россия 1
 https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
-#EXTINF:-1,Россия 24
+#EXTINF:-1 tvg-id="446" tvg-logo="https://i.imgur.com/tpqsFzm.png",Россия 24
 https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
-#EXTINF:-1,РЕН ТВ
+#EXTINF:-1 tvg-id="401" tvg-logo="https://i.imgur.com/18TAzYV.png",РЕН ТВ
 https://streaming.televizor-24-tochka.ru/live/14.m3u8
-#EXTINF:-1,Известия (IZ.RU)
+#EXTINF:-1 tvg-id="497" tvg-logo="https://iptvx.one/picons/izvestia.png",Известия (IZ.RU)
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-#EXTINF:-1,Звезда
+#EXTINF:-1 tvg-id="105" tvg-logo="https://i.imgur.com/c0L0ncA.png",Звезда
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
-#EXTINF:-1,ТВ Центр
+#EXTINF:-1 tvg-id="457" tvg-logo="https://i.imgur.com/ZP0D6Rd.png",ТВ Центр
 http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
-#EXTINF:-1,МИР
+#EXTINF:-1 tvg-id="460" tvg-logo="https://i.imgur.com/L2slsbG.png",МИР
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1,ОТВ Челябинск (БУЛАТ)
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/otv-chelyabinsk.png",ОТВ Челябинск (БУЛАТ)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_CHEL/variant.m3u8
-#EXTINF:-1,РБК
+#EXTINF:-1 tvg-id="486" tvg-logo="https://i.imgur.com/P2Qii5B.png",РБК
 https://online-video.rbc.ru/online/rbctvhd.m3u8
-#EXTINF:-1,Москва 24
+#EXTINF:-1 tvg-id="487" tvg-logo="https://i.imgur.com/gXbUMVy.png",Москва 24
 https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21
-#EXTINF:-1,360°
+#EXTINF:-1 tvg-id="474" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a5/360logoblack.png",360°
 https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
-#EXTINF:-1,Россия К (Культура)
+#EXTINF:-1 tvg-id="269" tvg-logo="https://i.imgur.com/S12gaLc.png",Россия К (Культура)
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
