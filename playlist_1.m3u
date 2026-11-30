@@ -2,9 +2,9 @@
 #EXTINF:-1,Первый канал
 https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1,Россия 1
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/russia1-hd/index.m3u8
+https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
 #EXTINF:-1,Россия 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8
+https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
 #EXTINF:-1,РЕН ТВ
 https://streaming.televizor-24-tochka.ru/live/14.m3u8
 #EXTINF:-1,Известия (IZ.RU)
@@ -22,6 +22,6 @@ https://online-video.rbc.ru/online/rbctvhd.m3u8
 #EXTINF:-1,Москва 24
 https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21
 #EXTINF:-1,360°
-http://360tv-cdn.facecast.io/360/channel2/1.m3u8
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
 #EXTINF:-1,Россия К (Культура)
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8

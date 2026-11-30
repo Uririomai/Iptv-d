@@ -14,17 +14,25 @@
           "role": "primary",
           "verification": "manifest_network_error",
           "provenance": "v0.1; authorization and playback not independently verified",
-          "last_checked": "2026-11-30T17:28:47Z"
+          "last_checked": "2026-11-30T17:28:47Z",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "result": "playback_failed",
+            "date": "2026-11-30",
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
+          }
         }
       ],
-      "status": "runner_error",
-      "notes": "DASH MPD; HLS предпочтителен, поддержка в OttPlayer не подтверждена.",
+      "status": "android_playback_failed",
+      "notes": "DASH MPD; HLS предпочтителен, поддержка в OttPlayer не подтверждена. Официальный веб-эфир; постоянный HLS без DRM или временных токенов пока не подтверждён.",
       "epg_aliases": [
         "Первый канал (+2)",
         "Первый канал +2",
         "Первый канал",
         "Первый канал HD"
-      ]
+      ],
+      "official_page": "https://www.1tv.ru/live"
     },
     {
       "position": 2,
@@ -34,30 +42,45 @@
       "sources": [
         {
           "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/russia1-hd/index.m3u8",
-          "role": "primary",
+          "role": "previous",
           "verification": "manifest_network_error",
           "provenance": "v0.1; authorization and playback not independently verified",
-          "last_checked": "2026-11-30T17:28:47Z"
+          "last_checked": "2026-11-30T17:28:47Z",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "result": "playback_failed",
+            "date": "2026-11-30",
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
+          }
         },
         {
           "url": "https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8",
-          "role": "candidate",
+          "role": "primary",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u; public candidate, not independently verified or approved for publication",
-          "notes": "MSK+2; not confirmed Chelyabinsk local inserts"
+          "notes": "MSK+2; not confirmed Chelyabinsk local inserts",
+          "last_checked": "2026-11-30T17:32:11Z",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "max_height": 1080
         },
         {
           "url": "https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u; public candidate, not independently verified or approved for publication",
-          "notes": "Federal feed, not regional"
+          "notes": "Federal feed, not regional",
+          "last_checked": "2026-11-30T17:32:11Z",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "max_height": 1080
         }
       ],
-      "status": "runner_error",
-      "notes": "Челябинск указан в URL; проверить реальную региональную версию.",
+      "status": "runner_sample_decoded_device_pending",
+      "notes": "Челябинск указан в URL; проверить реальную региональную версию. Временно основной HLS МСК+2; местные челябинские вставки не подтверждены.",
       "epg_aliases": [
         "Россия 1 (+2)",
         "Россия 1 +2",
@@ -74,38 +97,57 @@
       "sources": [
         {
           "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8",
-          "role": "primary",
+          "role": "previous",
           "verification": "manifest_network_error",
           "provenance": "v0.1; authorization and playback not independently verified",
-          "last_checked": "2026-11-30T17:28:47Z"
+          "last_checked": "2026-11-30T17:28:47Z",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "result": "playback_failed",
+            "date": "2026-11-30",
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
+          }
         },
         {
           "url": "https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8",
-          "role": "candidate",
+          "role": "primary",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u; public candidate, not independently verified or approved for publication",
-          "notes": "Federal feed"
+          "notes": "Federal feed",
+          "last_checked": "2026-11-30T17:32:11Z",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "max_height": 1080
         },
         {
           "url": "https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u; public candidate, not independently verified or approved for publication",
-          "notes": "Federal feed"
+          "notes": "Federal feed",
+          "last_checked": "2026-11-30T17:32:11Z",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "max_height": 1080
         },
         {
           "url": "https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u; public candidate, not independently verified or approved for publication",
-          "notes": "Federal feed; identity check needed"
+          "notes": "Federal feed; identity check needed",
+          "last_checked": "2026-11-30T17:32:11Z",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "max_height": 720
         }
       ],
-      "status": "runner_error",
-      "notes": "1080p указано в URL; фактическое разрешение не измерено.",
+      "status": "runner_sample_decoded_device_pending",
+      "notes": "1080p указано в URL; фактическое разрешение не измерено. Временно федеральный адаптивный HLS.",
       "epg_aliases": [
         "Россия 24 Челябинск",
         "Россия 24",
@@ -123,15 +165,30 @@
           "role": "primary",
           "verification": "manifest_http_error",
           "provenance": "v0.1; authorization and playback not independently verified",
-          "last_checked": "2026-11-30T17:28:47Z"
+          "last_checked": "2026-11-30T17:28:47Z",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "result": "playback_failed",
+            "date": "2026-11-30",
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
+          }
+        },
+        {
+          "url": "https://ad-hls-rentv.cdnvideo.ru/ren/smil:ren.smil/chunklist_b1024000.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://mksdv.ru/tv.php (listed HTTP URL; HTTPS variant is untested); broadcaster-labelled CDN, authorization not independently verified"
         }
       ],
-      "status": "runner_error",
+      "status": "android_playback_failed",
       "notes": "",
       "epg_aliases": [
         "РЕН ТВ",
         "РЕН ТВ HD"
-      ]
+      ],
+      "official_page": "https://ren.tv/"
     },
     {
       "position": 5,
@@ -144,10 +201,17 @@
           "role": "primary",
           "verification": "sample_decoded",
           "provenance": "v0.1; authorization and playback not independently verified",
-          "last_checked": "2026-11-30T17:28:47Z"
+          "last_checked": "2026-11-30T17:28:47Z",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "result": "video_played",
+            "date": "2026-11-30",
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
+          }
         }
       ],
-      "status": "runner_sample_decoded",
+      "status": "android_video_played",
       "notes": "",
       "epg_aliases": [
         "Известия",
@@ -165,10 +229,17 @@
           "role": "primary",
           "verification": "sample_decoded",
           "provenance": "v0.1; authorization and playback not independently verified",
-          "last_checked": "2026-11-30T17:28:47Z"
+          "last_checked": "2026-11-30T17:28:47Z",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "result": "video_played",
+            "date": "2026-11-30",
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
+          }
         }
       ],
-      "status": "runner_sample_decoded",
+      "status": "android_video_played",
       "notes": "",
       "epg_aliases": [
         "Звезда"
@@ -185,10 +256,17 @@
           "role": "primary",
           "verification": "sample_decoded",
           "provenance": "v0.1; authorization and playback not independently verified",
-          "last_checked": "2026-11-30T17:28:47Z"
+          "last_checked": "2026-11-30T17:28:47Z",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "result": "video_played",
+            "date": "2026-11-30",
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
+          }
         }
       ],
-      "status": "runner_sample_decoded",
+      "status": "android_video_played",
       "notes": "",
       "epg_aliases": [
         "ТВ Центр",
@@ -206,10 +284,17 @@
           "role": "primary",
           "verification": "sample_decoded",
           "provenance": "v0.1; authorization and playback not independently verified",
-          "last_checked": "2026-11-30T17:28:47Z"
+          "last_checked": "2026-11-30T17:28:47Z",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "result": "video_played",
+            "date": "2026-11-30",
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
+          }
         }
       ],
-      "status": "runner_sample_decoded",
+      "status": "android_video_played",
       "notes": "",
       "epg_aliases": [
         "Мир",
@@ -233,11 +318,11 @@
             "vpn": false,
             "result": "video_played",
             "date": "2026-11-30",
-            "evidence": "user report; Samsung not tested"
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
           }
         }
       ],
-      "status": "runner_sample_decoded",
+      "status": "android_video_played",
       "notes": "Приоритет. Официальный эфир: https://1obl.tv/online/",
       "epg_aliases": [
         "ОТВ Челябинск",
@@ -262,11 +347,11 @@
             "vpn": false,
             "result": "video_played",
             "date": "2026-11-30",
-            "evidence": "user report; Samsung not tested"
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
           }
         }
       ],
-      "status": "runner_sample_decoded",
+      "status": "android_video_played",
       "notes": "",
       "epg_aliases": [
         "РБК"
@@ -283,10 +368,17 @@
           "role": "primary",
           "verification": "sample_decoded",
           "provenance": "v0.1; authorization and playback not independently verified",
-          "last_checked": "2026-11-30T17:28:47Z"
+          "last_checked": "2026-11-30T17:28:47Z",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "result": "video_played",
+            "date": "2026-11-30",
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
+          }
         }
       ],
-      "status": "runner_sample_decoded",
+      "status": "android_video_played",
       "notes": "URL содержит sign; срок действия не установлен.",
       "epg_aliases": [
         "Москва 24"
@@ -300,30 +392,45 @@
       "sources": [
         {
           "url": "http://360tv-cdn.facecast.io/360/channel2/1.m3u8",
-          "role": "primary",
+          "role": "previous",
           "verification": "manifest_network_error",
           "provenance": "v0.1; authorization and playback not independently verified",
-          "last_checked": "2026-11-30T17:28:47Z"
+          "last_checked": "2026-11-30T17:28:47Z",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "result": "playback_failed",
+            "date": "2026-11-30",
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
+          }
         },
         {
           "url": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
-          "role": "candidate",
+          "role": "primary",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u; public candidate, not independently verified or approved for publication",
-          "notes": "Facecast candidate, verify actual broadcast"
+          "notes": "Facecast candidate, verify actual broadcast",
+          "last_checked": "2026-11-30T17:32:11Z",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "max_height": 1080
         },
         {
           "url": "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u; public candidate, not independently verified or approved for publication",
-          "notes": "Facecast candidate, verify actual broadcast"
+          "notes": "Facecast candidate, verify actual broadcast",
+          "last_checked": "2026-11-30T17:32:11Z",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "max_height": 1080
         }
       ],
-      "status": "runner_error",
-      "notes": "Добавлен логотип телеканала образца 2021 года (Wikimedia Commons); проверить актуальность после ребрендинга 2024. Новые Facecast-кандидаты не включены в M3U.",
+      "status": "runner_sample_decoded_device_pending",
+      "notes": "Добавлен логотип телеканала образца 2021 года (Wikimedia Commons); проверить актуальность после ребрендинга 2024. Новые Facecast-кандидаты не включены в M3U. Временно HTTPS Facecast; проверка содержания на устройстве нужна.",
       "epg_aliases": [
         "Телеканал 360",
         "Телеканал 360 HD",
@@ -368,10 +475,17 @@
           "role": "primary",
           "verification": "sample_decoded",
           "provenance": "v0.1; authorization and playback not independently verified",
-          "last_checked": "2026-11-30T17:28:47Z"
+          "last_checked": "2026-11-30T17:28:47Z",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "result": "video_played",
+            "date": "2026-11-30",
+            "evidence": "user report, v0.3.1 minimal and HLS-only imports; Samsung not tested"
+          }
         }
       ],
-      "status": "runner_sample_decoded",
+      "status": "android_video_played",
       "notes": "",
       "epg_aliases": [
         "Россия Культура",
