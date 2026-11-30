@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "playlist": "playlist_1.m3u",
+  "channels": [
+    {
+      "position": 1,
+      "name": "Первый канал",
+      "id": "ChannelOne.ru",
+      "logo": "https://i.imgur.com/1IqCGe9.png",
+      "sources": [
+        {
+          "url": "https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": "DASH MPD; HLS предпочтителен, поддержка в OttPlayer не подтверждена."
+    },
+    {
+      "position": 2,
+      "name": "Россия 1",
+      "id": "Russia1.ru",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png",
+      "sources": [
+        {
+          "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/russia1-hd/index.m3u8",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": "Челябинск указан в URL; проверить реальную региональную версию."
+    },
+    {
+      "position": 3,
+      "name": "Россия 24",
+      "id": "Russia24.ru",
+      "logo": "https://i.imgur.com/tpqsFzm.png",
+      "sources": [
+        {
+          "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": "1080p указано в URL; фактическое разрешение не измерено."
+    },
+    {
+      "position": 4,
+      "name": "РЕН ТВ",
+      "id": "RENTV.ru",
+      "logo": "https://i.imgur.com/18TAzYV.png",
+      "sources": [
+        {
+          "url": "https://streaming.televizor-24-tochka.ru/live/14.m3u8",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": ""
+    },
+    {
+      "position": 5,
+      "name": "Известия (IZ.RU)",
+      "id": "Izvestia.ru",
+      "logo": "https://iptvx.one/picons/izvestia.png",
+      "sources": [
+        {
+          "url": "http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": ""
+    },
+    {
+      "position": 6,
+      "name": "Звезда",
+      "id": "Zvezda.ru",
+      "logo": "https://i.imgur.com/c0L0ncA.png",
+      "sources": [
+        {
+          "url": "https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": ""
+    },
+    {
+      "position": 7,
+      "name": "ТВ Центр",
+      "id": "TVCentr.ru",
+      "logo": "https://i.imgur.com/ZP0D6Rd.png",
+      "sources": [
+        {
+          "url": "http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": ""
+    },
+    {
+      "position": 8,
+      "name": "МИР",
+      "id": "Mir.ru",
+      "logo": "https://i.imgur.com/L2slsbG.png",
+      "sources": [
+        {
+          "url": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": ""
+    },
+    {
+      "position": 9,
+      "name": "ОТВ Челябинск (БУЛАТ)",
+      "id": "otv-chelyabinsk",
+      "logo": "https://iptvx.one/picons/otv-chelyabinsk.png",
+      "sources": [
+        {
+          "url": "https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_CHEL/variant.m3u8",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": "Приоритет. Официальный эфир: https://1obl.tv/online/"
+    },
+    {
+      "position": 10,
+      "name": "РБК",
+      "id": "RBKTV.ru",
+      "logo": "https://i.imgur.com/P2Qii5B.png",
+      "sources": [
+        {
+          "url": "https://online-video.rbc.ru/online/rbctvhd.m3u8",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": ""
+    },
+    {
+      "position": 11,
+      "name": "Москва 24",
+      "id": "Moskva24.ru",
+      "logo": "https://i.imgur.com/gXbUMVy.png",
+      "sources": [
+        {
+          "url": "https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": "URL содержит sign; срок действия не установлен."
+    },
+    {
+      "position": 12,
+      "name": "360°",
+      "id": "360.ru",
+      "logo": null,
+      "sources": [
+        {
+          "url": "http://360tv-cdn.facecast.io/360/channel2/1.m3u8",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": "Логотип отсутствует."
+    },
+    {
+      "position": 13,
+      "name": "RT на русском",
+      "id": "rt-russian",
+      "logo": null,
+      "status": "identity_pending",
+      "official_page": "https://russian.rt.com/",
+      "notes": "Русскоязычная новостная служба; не подменять RTД или RT International.",
+      "sources": []
+    },
+    {
+      "position": 14,
+      "name": "Мосфильм. Золотая коллекция",
+      "id": "mosfilm-gold",
+      "logo": null,
+      "status": "subscription",
+      "official_page": "https://wink.ru/tv/mosfilm-zolotaya-kollektsiya",
+      "notes": "Также НТВ-ПЛЮС: https://ntvplus.ru/channel/mosfilm-zolotaya-kollektsiya-532",
+      "sources": []
+    },
+    {
+      "position": 15,
+      "name": "Россия К (Культура)",
+      "id": "RussiaK.ru",
+      "logo": "https://i.imgur.com/S12gaLc.png",
+      "sources": [
+        {
+          "url": "https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8",
+          "role": "primary",
+          "verification": "untested",
+          "provenance": "v0.1; authorization and playback not independently verified"
+        }
+      ],
+      "status": "untested",
+      "notes": ""
+    },
+    {
+      "position": 16,
+      "name": "Наука",
+      "id": "nauka",
+      "logo": null,
+      "status": "subscription",
+      "official_page": "https://wink.ru/tv/nauka",
+      "notes": "Официальный сайт: https://naukatv.ru/",
+      "sources": []
+    },
+    {
+      "position": 17,
+      "name": "История",
+      "id": "istoriya",
+      "logo": null,
+      "status": "subscription",
+      "official_page": "https://wink.ru/tv/istoriya",
+      "notes": "Официальный сайт: https://istoriya.tv/",
+      "sources": []
+    },
+    {
+      "position": 18,
+      "name": "Живая природа",
+      "id": "wild-nature",
+      "logo": null,
+      "status": "subscription",
+      "official_page": "https://www.orion-express.ru/channels/16",
+      "notes": "Живая природа HD, не Живая Планета.",
+      "sources": []
+    },
+    {
+      "position": 19,
+      "name": "National Geographic",
+      "id": "national-geographic",
+      "logo": null,
+      "status": "discontinued_ru",
+      "official_page": "https://ntvplus.ru/company/novosti/izmeneniya-v-paketirovanii-2141",
+      "notes": "Вещание в РФ прекращено 01.10.2022; замену не согласовывали.",
+      "sources": []
+    },
+    {
+      "position": 20,
+      "name": "Матч ТВ",
+      "id": "match-tv",
+      "logo": null,
+      "status": "source_pending",
+      "official_page": "https://matchtv.ru/video/channel",
+      "notes": "Сторонний кандидат из Free-TV/IPTV: https://streaming.televizor-24-tochka.ru/live/6.m3u8 ; происхождение, доступность и права не подтверждены; не включать автоматически.",
+      "sources": [
+        {
+          "url": "https://streaming.televizor-24-tochka.ru/live/6.m3u8",
+          "role": "candidate",
+          "verification": "untested",
+          "provenance": "https://github.com/Free-TV/IPTV/blob/master/lists/russia.md; distribution rights not confirmed; not published"
+        }
+      ]
+    }
+  ]
+}

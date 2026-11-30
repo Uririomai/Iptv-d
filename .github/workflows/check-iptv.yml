@@ -1,0 +1,37 @@
+name: IPTV diagnostics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'channels.json'
+      - 'playlist_1.m3u'
+      - 'scripts/**'
+      - '.github/workflows/check-iptv.yml'
+permissions:
+  contents: read
+concurrency:
+  group: iptv-diagnostics
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Validate playlist configuration
+        run: python3 scripts/build_playlist.py
+      - name: Check manifests and decode samples
+        run: python3 scripts/check_streams.py
+      - name: Upload diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: iptv-report
+          path: reports/latest.json
+          if-no-files-found: warn
+          retention-days: 30
