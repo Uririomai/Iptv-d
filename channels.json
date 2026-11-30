@@ -47,8 +47,17 @@
           "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_1TV_7/variant.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
-          "provenance": "https://github.com/twixoffltdco/livetv; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions"
+          "verification": "sample_decoded",
+          "provenance": "https://github.com/twixoffltdco/livetv; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions",
+          "http_status": 200,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "reported_width": 1980,
+          "reported_height": 1920,
+          "decoded_video_frames": 100,
+          "decoded_audio_frames": 187,
+          "last_checked_run": 46479197941,
+          "notes": "Unusual reported dimensions; actual live channel identity, access permission and Android playback unverified."
         }
       ],
       "status": "android_playback_failed",
@@ -269,8 +278,17 @@
           "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
-          "provenance": "https://github.com/MaximKiselev/iptv/blob/main/playlist.m3u; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions"
+          "verification": "sample_decoded",
+          "provenance": "https://github.com/MaximKiselev/iptv/blob/main/playlist.m3u; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions",
+          "http_status": 200,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "reported_width": 1980,
+          "reported_height": 1920,
+          "decoded_video_frames": 100,
+          "decoded_audio_frames": 187,
+          "last_checked_run": 46479197941,
+          "notes": "Unusual reported dimensions; actual live channel identity, access permission and Android playback unverified."
         }
       ],
       "status": "android_playback_failed",
@@ -823,8 +841,17 @@
           "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
-          "provenance": "https://github.com/misukex/iptv-checker/blob/main/channels.m3u; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions"
+          "verification": "sample_decoded",
+          "provenance": "https://github.com/misukex/iptv-checker/blob/main/channels.m3u; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions",
+          "http_status": 200,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "reported_width": 1980,
+          "reported_height": 1920,
+          "decoded_video_frames": 100,
+          "decoded_audio_frames": 187,
+          "last_checked_run": 46479197941,
+          "notes": "Unusual reported dimensions; actual live channel identity, access permission and Android playback unverified."
         }
       ],
       "epg_aliases": [

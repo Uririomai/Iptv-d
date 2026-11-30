@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1,Первый канал (тест)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TV_7/variant.m3u8
+#EXTINF:-1,РЕН ТВ (тест)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+#EXTINF:-1,Матч ТВ (тест)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
