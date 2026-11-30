@@ -85,7 +85,7 @@
           "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8",
           "role": "primary",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/MaximKiselev/iptv/blob/main/playlist.m3u",
           "notes": "Federal channel, different variant from failed CH_1TV_7. Actual regional edition unconfirmed.",
           "channel_identity": "Первый канал",
@@ -97,13 +97,17 @@
             "date": "2026-11-30",
             "result": "video_played",
             "evidence": "user report v0.5.4"
-          }
+          },
+          "last_checked_run": 46483612258,
+          "http_status": 200,
+          "video_codec": "h264",
+          "audio_codec": "aac"
         },
         {
           "url": "http://iptv.ktkru.ru:8001/index.m3u8",
           "role": "rejected",
           "probe": false,
-          "verification": "untested",
+          "verification": "manifest_network_error",
           "provenance": "https://github.com/Televison/IPTV-Global/blob/master/playlists/playlist_russia.m3u8",
           "notes": "Publicly listed federal channel, old source; provider availability and access unverified.",
           "channel_identity": "Первый канал",
@@ -115,13 +119,14 @@
             "date": "2026-11-30",
             "result": "playback_failed",
             "evidence": "user report v0.5.4"
-          }
+          },
+          "last_checked_run": 46483612258
         },
         {
           "url": "https://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_1TV/variant.m3u8",
           "role": "rejected",
           "probe": false,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/MaximKiselev/iptv/blob/main/playlist.m3u",
           "notes": "Regional +9 edition; diagnostic only, not preferred +2; no access bypass.",
           "channel_identity": "Первый канал",
@@ -133,7 +138,11 @@
             "date": "2026-11-30",
             "result": "playback_failed",
             "evidence": "user report v0.5.4"
-          }
+          },
+          "last_checked_run": 46483612258,
+          "http_status": 200,
+          "video_codec": "h264",
+          "audio_codec": "aac"
         }
       ],
       "status": "android_video_played",
@@ -150,7 +159,8 @@
         "date": "2026-11-30",
         "run": 46474185586,
         "visual_identity": "not_verified"
-      }
+      },
+      "region_policy": "Any time-shifted or regional edition of Russian Channel One acceptable; actual edition recorded separately. No circumvention of territorial access restrictions."
     },
     {
       "position": 2,
@@ -860,7 +870,7 @@
           "url": "http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8",
           "role": "promoted",
           "probe": false,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
           "notes": "ViNTERA lists channel on https://vintera.tv/; direct external playback unverified.",
           "channel_identity": "Советское кино",
@@ -873,7 +883,11 @@
             "result": "video_played",
             "evidence": "user report v0.5.4"
           },
-          "promoted_to": "sovetskoe-kino"
+          "promoted_to": "sovetskoe-kino",
+          "last_checked_run": 46483612258,
+          "http_status": 200,
+          "video_codec": "h264",
+          "audio_codec": "aac"
         },
         {
           "url": "https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8",
@@ -885,6 +899,17 @@
           "channel_identity": "Москва Доверие",
           "test_label": "Москва Доверие",
           "test_batch": "0.5.5"
+        },
+        {
+          "url": "http://stitch.teletarget.ru/vintera/movieclassic/index.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/loganettv/playlists/blob/main/mega.m3u",
+          "notes": "ViNTERA lists channel on https://vintera.tv/; world cinema classics, not exclusively Soviet films; cable distribution may be paid, public web platform feed candidate only.",
+          "channel_identity": "Классика кино",
+          "test_label": "Классика кино",
+          "test_batch": "0.5.6"
         }
       ],
       "epg_aliases": [
@@ -999,7 +1024,7 @@
           "url": "https://a3569457567-s70378.cdn.ngenix.net/galaxy/1/index.m3u8",
           "role": "rejected",
           "probe": false,
-          "verification": "untested",
+          "verification": "manifest_network_error",
           "provenance": "https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
           "notes": "Publicly listed CDN candidate, channel available via free web offer https://antenna-tv.com/ru/channel/tayny-galaktiki; exact source entitlement and identity not established. Official https://www.galaxy-tv.ru/.",
           "channel_identity": "Тайны Галактики (Galaxy)",
@@ -1011,7 +1036,8 @@
             "date": "2026-11-30",
             "result": "playback_failed",
             "evidence": "user report v0.5.4"
-          }
+          },
+          "last_checked_run": 46483612258
         },
         {
           "url": "https://stream.sunset-media.ru/Free/Free/3.m3u8",
@@ -1109,6 +1135,17 @@
             "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
           },
           "promoted_to": "big-asia"
+        },
+        {
+          "url": "http://live-ratnik.cdnvideo.ru/ratnik/ratnik2.sdp/playlist.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/demonnn79/iptv/commit/master",
+          "notes": "History and education channel; https://premier.one/tv/ratnik. Broadcaster-labelled CDN; direct playback unverified.",
+          "channel_identity": "Ратник",
+          "test_label": "Ратник",
+          "test_batch": "0.5.6"
         }
       ],
       "epg_aliases": [
@@ -1145,7 +1182,7 @@
           "url": "http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8",
           "role": "promoted",
           "probe": false,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
           "notes": "Additional nature/travel/documentary candidate; ViNTERA public platform; not a dedicated animal channel. Direct playback and authorization not independently verified.",
           "channel_identity": "Неизвестная планета",
@@ -1158,7 +1195,11 @@
             "result": "video_played",
             "evidence": "user report v0.5.4"
           },
-          "promoted_to": "neizvestnaya-planeta"
+          "promoted_to": "neizvestnaya-planeta",
+          "last_checked_run": 46483612258,
+          "http_status": 200,
+          "video_codec": "h264",
+          "audio_codec": "aac"
         }
       ],
       "epg_aliases": [
@@ -1578,7 +1619,7 @@
           "url": "http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8",
           "role": "primary",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
           "notes": "ViNTERA lists channel on https://vintera.tv/; direct external playback unverified.",
           "channel_identity": "Советское кино",
@@ -1589,7 +1630,11 @@
             "date": "2026-11-30",
             "result": "video_played",
             "evidence": "user report v0.5.4"
-          }
+          },
+          "last_checked_run": 46483612258,
+          "http_status": 200,
+          "video_codec": "h264",
+          "audio_codec": "aac"
         }
       ],
       "epg_aliases": [
@@ -1611,7 +1656,7 @@
           "url": "http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8",
           "role": "primary",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
           "notes": "Additional nature/travel/documentary candidate; ViNTERA public platform; not a dedicated animal channel. Direct playback and authorization not independently verified.",
           "channel_identity": "Неизвестная планета",
@@ -1622,7 +1667,11 @@
             "date": "2026-11-30",
             "result": "video_played",
             "evidence": "user report v0.5.4"
-          }
+          },
+          "last_checked_run": 46483612258,
+          "http_status": 200,
+          "video_codec": "h264",
+          "audio_codec": "aac"
         }
       ],
       "epg_aliases": [
@@ -1694,7 +1743,10 @@
       "pages": [
         "https://www.cableman.ru/channels/table/all",
         "https://uzvision.tv/en/channel/rodnoe-kino",
-        "https://wink.ru/tv/rodnoe-kino"
+        "https://wink.ru/tv/rodnoe-kino",
+        "https://premier.one/tv/rodnoe-kino",
+        "https://www.nastroykino.ru/rodnoe-kino",
+        "https://24h.tv/channels/kino"
       ],
       "notes": "UZVision advertises free browser viewing; Wink subscription. No confirmed public direct HLS from free offer."
     },
@@ -1705,8 +1757,10 @@
       "pages": [
         "https://uzvision.tv/en/channel/pervyy-kosmicheskiy",
         "https://www.tricolor.ru/channels/pervyy-kosmicheskiy-hd/",
-        "https://uzvision.tv/en/channel/pervyy-kosmicheskiy",
-        "https://app.clicktv.uz/channels/2/pervyj-kosmicheskij"
+        "https://app.clicktv.uz/channels/2/pervyj-kosmicheskij",
+        "https://sputnik24.tv/smotret/pervyj-kosmicheskij-hd",
+        "https://razu.ru/tv/pervyy-kosmicheskiy",
+        "https://vits.tv/ru/tv/pervyy-kosmicheskiy/"
       ],
       "notes": "UZVision advertises free viewing but displays territorial unavailability. Cinerama and other operator URLs in catalogs not confirmed as authorized for external playback."
     },
