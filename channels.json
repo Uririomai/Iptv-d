@@ -69,9 +69,10 @@
           "url": "https://live-okkotv.cdnvideo.ru/okkotv/1tv.smil/playlist.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
+          "verification": "manifest_network_error",
           "provenance": "https://github.com/lewandos/free-iptv/blob/main/russia.m3u8; public HLS listed for free federal channel; direct third-party player support and regional edition unconfirmed",
-          "test_label": "Первый канал — Okko HLS"
+          "test_label": "Первый канал — Okko HLS",
+          "last_checked_run": 46480914776
         }
       ],
       "status": "android_playback_failed",
@@ -699,7 +700,18 @@
       "status": "identity_pending",
       "official_page": "https://russian.rt.com/",
       "notes": "Русскоязычная новостная служба; не подменять RTД или RT International.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/MaximKiselev/iptv/blob/main/playlist.m3u",
+          "notes": "Russian documentary channel; https://rutube.ru/u/rtdrussian/; not identical to RT Russian news; do not promote without user choice.",
+          "channel_identity": "RTД (документальный)",
+          "test_label": "RTД (документальный) (альтернатива)"
+        }
+      ],
       "epg_aliases": [
         "RT на русском"
       ],
@@ -721,7 +733,28 @@
       "status": "subscription",
       "official_page": "https://wink.ru/tv/mosfilm-zolotaya-kollektsiya",
       "notes": "Также НТВ-ПЛЮС: https://ntvplus.ru/channel/mosfilm-zolotaya-kollektsiya-532",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Free thematic broadcaster channel: https://t.me/s/smotrim_ru?before=34577; studio Gorky films.",
+          "channel_identity": "Смотрим 100% Горького",
+          "test_label": "Смотрим 100% Горького (альтернатива)"
+        },
+        {
+          "url": "https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Classic Soviet films and archives; https://programma-peredach.com/kanal_smotrim-100-klassika/info/.",
+          "channel_identity": "Смотрим 100% Классика",
+          "test_label": "Смотрим 100% Классика (альтернатива)"
+        }
+      ],
       "epg_aliases": [
         "Мосфильм. Золотая коллекция"
       ],
@@ -793,7 +826,18 @@
       "status": "subscription",
       "official_page": "https://wink.ru/tv/nauka",
       "notes": "Официальный сайт: https://naukatv.ru/",
-      "sources": [],
+      "sources": [
+        {
+          "url": "http://s1.tv-nano.com/Nano_rec/index.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Broadcaster-named domain; science/technology. Free third-party playback not yet confirmed.",
+          "channel_identity": "Нано ТВ HD",
+          "test_label": "Нано ТВ HD (альтернатива)"
+        }
+      ],
       "epg_aliases": [
         "Наука",
         "Наука 2.0"
@@ -824,7 +868,28 @@
       "status": "subscription",
       "official_page": "https://wink.ru/tv/istoriya",
       "notes": "Официальный сайт: https://istoriya.tv/",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Documentary and archival programming; https://tv.yandex.ru/channel/smotrim-100-fakty-1635.",
+          "channel_identity": "Смотрим 100% Факты",
+          "test_label": "Смотрим 100% Факты (альтернатива)"
+        },
+        {
+          "url": "https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+          "notes": "Broadcaster CDN; listed among free channels at https://24h.tv/channelsfree; identity and external playback still to verify.",
+          "channel_identity": "Неизвестная Россия",
+          "test_label": "Неизвестная Россия (альтернатива)"
+        }
+      ],
       "epg_aliases": [
         "История"
       ],
@@ -901,18 +966,27 @@
           "url": "http://bamus-eng-roku.amagi.tv/playlist1080p.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
+          "verification": "manifest_network_error",
           "provenance": "https://github.com/Ivan070377/Russia-TV; Roku FAST feed; free distribution documented at https://blueantmedia.com/2021/05/love-nature-debuts-on-vizio-smartcast-as-a-free-ad-supported-linear-channel/; English feed likely",
-          "test_label": "Love Nature — природа (FAST)"
+          "test_label": "Love Nature — природа (FAST)",
+          "last_checked_run": 46480914776
         },
         {
           "url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/hujingguang/ChinaIPTV/blob/main/Global.m3u8; WildEarth free platform distribution; https://wildearth.tv/; distinct alternative for slot 19, English likely",
           "test_label": "WildEarth — природа (альтернатива)",
-          "channel_identity": "WildEarth"
+          "channel_identity": "WildEarth",
+          "last_checked_run": 46480914776,
+          "http_status": 200,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "reported_width": 1920,
+          "reported_height": 1080,
+          "decoded_video_frames": 100,
+          "decoded_audio_frames": 140
         }
       ]
     },
