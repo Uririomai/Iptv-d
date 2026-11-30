@@ -18,9 +18,11 @@ for c in channels:
     assert len(primary) <= 1
     if not primary:
         continue
-    line = '#EXTINF:-1 tvg-id="' + c["id"] + '"'
-    if c["logo"]:
-        line += ' tvg-logo="' + c["logo"] + '"'
+    line = '#EXTINF:-1'
+    if cfg.get("playlist_format", "extended") == "extended":
+        line += ' tvg-id="' + c["id"] + '"'
+        if c["logo"]:
+            line += ' tvg-logo="' + c["logo"] + '"'
     lines.extend([line + "," + c["name"], primary[0]["url"]])
 output = "\n".join(lines) + "\n"
 path = root / cfg["playlist"]
