@@ -891,25 +891,37 @@
         },
         {
           "url": "https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "rejected",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://publiciptv.com/channels/moskvadoveriyeru",
           "notes": "Official free live page https://www.doverie-tv.ru/live; listed HLS candidate, not confirmed; Soviet films and cultural programming.",
           "channel_identity": "Москва Доверие",
           "test_label": "Москва Доверие",
-          "test_batch": "0.5.5"
+          "test_batch": "0.5.5",
+          "device_test": {
+            "platform": "Android",
+            "date": "2026-11-30",
+            "result": "playback_failed",
+            "evidence": "user report v0.5.6; all four failed"
+          }
         },
         {
           "url": "http://stitch.teletarget.ru/vintera/movieclassic/index.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "rejected",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://github.com/loganettv/playlists/blob/main/mega.m3u",
           "notes": "ViNTERA lists channel on https://vintera.tv/; world cinema classics, not exclusively Soviet films; cable distribution may be paid, public web platform feed candidate only.",
           "channel_identity": "Классика кино",
           "test_label": "Классика кино",
-          "test_batch": "0.5.6"
+          "test_batch": "0.5.6",
+          "device_test": {
+            "platform": "Android",
+            "date": "2026-11-30",
+            "result": "playback_failed",
+            "evidence": "user report v0.5.6; all four failed"
+          }
         }
       ],
       "epg_aliases": [
@@ -1041,14 +1053,31 @@
         },
         {
           "url": "https://stream.sunset-media.ru/Free/Free/3.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "rejected",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://tvmos.ru/sunset-space/",
           "notes": "Space and astronomy channel; public embedded player URL, availability and external playback not verified.",
           "channel_identity": "Sunset Space",
           "test_label": "Sunset Space",
-          "test_batch": "0.5.5"
+          "test_batch": "0.5.5",
+          "device_test": {
+            "platform": "Android",
+            "date": "2026-11-30",
+            "result": "playback_failed",
+            "evidence": "user report v0.5.6; all four failed"
+          }
+        },
+        {
+          "url": "https://d111bsx9oooqoh.cloudfront.net/playlist.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://teater.id/en/channel/space-live-powered-by-sen — free FAST channel with explicit VLC copy link",
+          "notes": "Live views from ISS, not a Russian-language documentary channel. 4K footage advertised; actual feed rendition and Android compatibility unverified.",
+          "channel_identity": "Space Live powered by Sen",
+          "test_label": "Space Live — космос с МКС",
+          "test_batch": "0.5.7"
         }
       ],
       "epg_aliases": [
@@ -1138,14 +1167,20 @@
         },
         {
           "url": "http://live-ratnik.cdnvideo.ru/ratnik/ratnik2.sdp/playlist.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "rejected",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://github.com/demonnn79/iptv/commit/master",
           "notes": "History and education channel; https://premier.one/tv/ratnik. Broadcaster-labelled CDN; direct playback unverified.",
           "channel_identity": "Ратник",
           "test_label": "Ратник",
-          "test_batch": "0.5.6"
+          "test_batch": "0.5.6",
+          "device_test": {
+            "platform": "Android",
+            "date": "2026-11-30",
+            "result": "playback_failed",
+            "evidence": "user report v0.5.6; all four failed"
+          }
         }
       ],
       "epg_aliases": [
@@ -1841,11 +1876,10 @@
     }
   ],
   "last_device_batch": {
-    "version": "0.5.4",
+    "version": "0.5.6",
     "platform": "Android",
-    "vpn": false,
-    "passed": 3,
-    "failed": 3,
+    "passed": 0,
+    "failed": 4,
     "date": "2026-11-30"
   }
 }

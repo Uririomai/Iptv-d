@@ -1,9 +1,3 @@
 #EXTM3U
-#EXTINF:-1,Sunset Space
-https://stream.sunset-media.ru/Free/Free/3.m3u8
-#EXTINF:-1,Москва Доверие
-https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
-#EXTINF:-1,Классика кино
-http://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
-#EXTINF:-1,Ратник
-http://live-ratnik.cdnvideo.ru/ratnik/ratnik2.sdp/playlist.m3u8
+#EXTINF:-1,Space Live — космос с МКС
+https://d111bsx9oooqoh.cloudfront.net/playlist.m3u8
