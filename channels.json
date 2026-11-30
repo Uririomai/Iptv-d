@@ -25,8 +25,8 @@
         },
         {
           "url": "http://hls.cn.ru/streaming/1kanal/tvrec/playlist.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "rejected",
+          "probe": false,
           "verification": "video_only_sample",
           "provenance": "https://peers.tv/files/2163/ — provider's published M3U format example; actual live access and identity unverified",
           "last_checked": "2026-11-30T17:48:04Z",
@@ -35,7 +35,20 @@
           "width": 720,
           "max_height": 576,
           "decoded_video_frames": 97,
-          "decoded_audio_frames": 0
+          "decoded_audio_frames": 0,
+          "device_test": {
+            "platform": "Android",
+            "date": "2026-11-30",
+            "result": "no_video_no_audio",
+            "evidence": "user report v0.4.1 diagnostic"
+          }
+        },
+        {
+          "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_1TV_7/variant.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/twixoffltdco/livetv; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions"
         }
       ],
       "status": "android_playback_failed",
@@ -251,6 +264,13 @@
           "provenance": "Public HTTP variant listed in original source documentation; no headers/tokens or access bypass; actual availability and identity unverified",
           "http_status": 503,
           "last_checked": "2026-11-30T17:48:04Z"
+        },
+        {
+          "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/MaximKiselev/iptv/blob/main/playlist.m3u; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions"
         }
       ],
       "status": "android_playback_failed",
@@ -259,7 +279,7 @@
         "РЕН ТВ",
         "РЕН ТВ HD"
       ],
-      "official_page": "https://rutube.ru/feeds/rentv/all/",
+      "official_page": "https://rutube.ru/feeds/rentv/",
       "logo_check": {
         "status": "image_downloaded",
         "date": "2026-11-30",
@@ -470,6 +490,13 @@
         "date": "2026-11-30",
         "run": 46474185586,
         "visual_identity": "not_verified"
+      },
+      "epg_alternative": {
+        "page": "https://epg.pw/last/7078.html",
+        "url": "https://epg.pw/api/epg.xml?channel_id=7078",
+        "provider_channel_id": "7078",
+        "status": "candidate",
+        "notes": "Provider page lists OTV Chelyabinsk; XML response and actual XMLTV id not verified; no change to main playlist."
       }
     },
     {
@@ -791,6 +818,13 @@
           "verification": "untested",
           "provenance": "https://github.com/Free-TV/IPTV/blob/master/lists/russia.md; distribution rights not confirmed; not published",
           "probe": false
+        },
+        {
+          "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/misukex/iptv-checker/blob/main/channels.m3u; listed public URL, operator access and actual feed not confirmed; no bypass of access restrictions"
         }
       ],
       "epg_aliases": [
@@ -818,13 +852,18 @@
     "device_test": {
       "platform": "Android",
       "date": "2026-11-30",
-      "result": "EPG displayed in diagnostic playlist; individual programme alignment not verified"
+      "result": "EPG displayed in main v0.4.1 and diagnostic playlist; individual programme alignment not verified"
     }
   },
   "playlist_format": "extended_xmltv",
   "logo_device_test": {
     "platform": "Android",
     "date": "2026-11-30",
-    "result": "logos displayed in diagnostic playlist; each logo identity not verified"
+    "result": "logos displayed in main v0.4.1 and diagnostic playlist; each logo identity not verified"
+  },
+  "import_device_test": {
+    "platform": "Android",
+    "date": "2026-11-30",
+    "result": "main extended_xmltv playlist loaded"
   }
 }

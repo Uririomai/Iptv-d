@@ -74,6 +74,25 @@ def epg():
                      "exact_id_match": any(x["id"] == c["id"] for x in found)})
     return {"status": "parsed", "channels": rows, "mime": mime}
 
+def regional_epg():
+    c = next(c for c in CONFIG["channels"] if c["position"] == 9)
+    try:
+        data, mime = fetch(c["epg_alternative"]["url"], 2_000_000)
+        if data.startswith(b"\x1f\x8b"):
+            with gzip.GzipFile(fileobj=io.BytesIO(data)) as gz:
+                data = gz.read(10_000_001)
+        if len(data) > 10_000_000:
+            raise ValueError("regional XML too large")
+        root = ET.fromstring(data)
+        if root.tag != "tv":
+            raise ValueError("not XMLTV")
+        channels = [{"id": ch.get("id"), "names": [n.text for n in ch.findall("display-name")],
+                     "programmes": sum(p.get("channel") == ch.get("id") for p in root.findall("programme"))}
+                    for ch in root.findall("channel")]
+        return {"status": "parsed", "channels": channels, "mime": mime}
+    except Exception as e:
+        return {"status": "error", "error": str(e)[:200]}
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--epg", action="store_true")
@@ -88,6 +107,8 @@ def main():
             result["epg"] = {"status": "error", "error": str(e)[:200]}
     else:
         result["epg"] = {"status": "skipped_weekly_limit"}
+    if args.epg:
+        result["regional_epg"] = regional_epg()
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=2))
