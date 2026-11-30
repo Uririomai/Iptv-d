@@ -64,6 +64,14 @@
             "result": "playback_failed",
             "evidence": "user report v0.4.3; no Samsung test"
           }
+        },
+        {
+          "url": "https://live-okkotv.cdnvideo.ru/okkotv/1tv.smil/playlist.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/lewandos/free-iptv/blob/main/russia.m3u8; public HLS listed for free federal channel; direct third-party player support and regional edition unconfirmed",
+          "test_label": "Первый канал — Okko HLS"
         }
       ],
       "status": "android_playback_failed",
@@ -694,7 +702,16 @@
       "sources": [],
       "epg_aliases": [
         "RT на русском"
-      ]
+      ],
+      "research": {
+        "status": "no_confirmed_russian_news_linear_feed",
+        "pages": [
+          "https://ok.ru/rtrussian",
+          "https://www.russcpa.ru/partnery/russia-today/",
+          "https://www.tricolor.ru/channels/rtd/"
+        ],
+        "notes": "RT Russian news is a web news service; RTД is documentary Russian-language television, not the same. No substitution without permission."
+      }
     },
     {
       "position": 14,
@@ -714,6 +731,16 @@
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
+      },
+      "research": {
+        "status": "subscription_or_unverified_catalog",
+        "pages": [
+          "https://www.mosfilm.ru/about/news/tri-goda-v-efire-telekanal-mosfilm-zolotaya-kollektsiya-zapuskaet-poyasnoe-veshchanie-/",
+          "https://www.tricolor.ru/channels/mosfilm-zolotaya-kollektsiya/",
+          "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "https://github.com/smagap/iptv/blob/main/playlist.m3u"
+        ],
+        "notes": "Catalog lists operator URLs; public standalone M3U entitlement not verified. Do not copy private or subscription streams to public test."
       }
     },
     {
@@ -777,6 +804,16 @@
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
+      },
+      "research": {
+        "status": "public_web_offer_no_confirmed_external_hls",
+        "pages": [
+          "https://uzvision.tv/ru/channel/nauka",
+          "https://kion.ru/tv/all-channels",
+          "https://github.com/iptv-org/iptv/issues/22650",
+          "https://www.tuva.ru/faq/"
+        ],
+        "notes": "Free web viewing advertised by UZVision, external player permission and HLS not confirmed. Tuva provider describes authenticated services; do not assume public entitlement."
       }
     },
     {
@@ -797,6 +834,16 @@
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
+      },
+      "research": {
+        "status": "subscription_or_unverified_catalog",
+        "pages": [
+          "https://istoriya.tv/",
+          "https://kion.ru/tv/all-channels",
+          "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "https://github.com/smagap/iptv/blob/main/playlist.m3u"
+        ],
+        "notes": "Broadcaster states paid TV distribution; no verified free standalone HLS or subscriber playlist."
       }
     },
     {
@@ -818,19 +865,55 @@
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
+      },
+      "research": {
+        "status": "provider_distribution_no_confirmed_public_m3u",
+        "pages": [
+          "https://tv.ufanet.ru/channels",
+          "https://sputnik24.tv/prirodnye",
+          "https://www.cableman.ru/channel/zhivaya-priroda-hd",
+          "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u"
+        ],
+        "notes": "Provider lists channel; third-party aggregator disclaims direct agreements with all broadcasters; public player entitlement unconfirmed."
       }
     },
     {
       "position": 19,
-      "name": "National Geographic",
-      "id": "national-geographic",
+      "name": "Love Nature",
+      "id": "love-nature",
       "logo": null,
-      "status": "discontinued_ru",
-      "official_page": "https://ntvplus.ru/company/novosti/izmeneniya-v-paketirovanii-2141",
-      "notes": "Вещание в РФ прекращено 01.10.2022; замену не согласовывали.",
-      "sources": [],
+      "status": "replacement_candidate",
+      "official_page": "https://lovenature.com/channel-finder/",
+      "notes": "User approved replacing National Geographic with a wildlife channel on 2026-11-30. Love Nature is primary replacement candidate; WildEarth is an alternative only. FAST feeds may be English and territory limited. Neither is promoted until playback/identity check. Prior National Geographic configuration is retained below.",
+      "replaces": {
+        "name": "National Geographic",
+        "id": "national-geographic",
+        "status": "discontinued_ru",
+        "official_page": "https://ntvplus.ru/company/novosti/izmeneniya-v-paketirovanii-2141",
+        "notes": "Вещание в РФ прекращено 01.10.2022; замену не согласовывали."
+      },
       "epg_aliases": [
-        "National Geographic"
+        "Love Nature",
+        "Love Nature HD"
+      ],
+      "sources": [
+        {
+          "url": "http://bamus-eng-roku.amagi.tv/playlist1080p.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/Ivan070377/Russia-TV; Roku FAST feed; free distribution documented at https://blueantmedia.com/2021/05/love-nature-debuts-on-vizio-smartcast-as-a-free-ad-supported-linear-channel/; English feed likely",
+          "test_label": "Love Nature — природа (FAST)"
+        },
+        {
+          "url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/hujingguang/ChinaIPTV/blob/main/Global.m3u8; WildEarth free platform distribution; https://wildearth.tv/; distinct alternative for slot 19, English likely",
+          "test_label": "WildEarth — природа (альтернатива)",
+          "channel_identity": "WildEarth"
+        }
       ]
     },
     {
@@ -916,5 +999,6 @@
     "platform": "Android",
     "date": "2026-11-30",
     "result": "main extended_xmltv playlist loaded"
-  }
+  },
+  "test_playlist": "diagnostics/new-channels.m3u"
 }
