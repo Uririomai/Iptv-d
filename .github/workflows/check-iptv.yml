@@ -18,7 +18,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Install FFmpeg
@@ -27,11 +27,18 @@ jobs:
         run: python3 scripts/build_playlist.py
       - name: Check manifests and decode samples
         run: python3 scripts/check_streams.py
+      - name: Check logos and weekly EPG mapping
+        run: |
+          if [ "$(date -u +%u)" = "7" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${{ github.event_name }}" = "push" ]; then
+            python3 scripts/check_metadata.py --epg
+          else
+            python3 scripts/check_metadata.py
+          fi
       - name: Upload diagnostics
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: iptv-report
-          path: reports/latest.json
+          path: reports/*.json
           if-no-files-found: warn
           retention-days: 30

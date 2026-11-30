@@ -15,7 +15,7 @@ REPORT = ROOT / "reports" / "latest.json"
 
 def inspect_source(source):
     url = source["url"]
-    result = {"role": source["role"], "manifest": "unknown", "status": "unverified"}
+    result = {"url": url, "role": source["role"], "manifest": "unknown", "status": "unverified"}
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Personal-IPTV-monitor/0.2"})
         with urllib.request.urlopen(req, timeout=12) as response:
@@ -72,7 +72,7 @@ def inspect_channel(channel):
     return {"position": channel["position"], "name": channel["name"],
             "configuration_status": channel["status"],
             "sources": [inspect_source(s) for s in channel["sources"]
-                        if s["role"] in ("primary", "backup")],
+                        if s["role"] in ("primary", "backup") or s.get("probe")],
             "candidate_count": sum(s["role"] == "candidate" for s in channel["sources"])}
 
 def main():
@@ -86,6 +86,8 @@ def main():
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for ch in channels:
         print(ch["name"], ": ", ", ".join(s["status"] for s in ch["sources"]) or "no approved source")
+        for source in ch["sources"]:
+            print("  ", json.dumps(source, ensure_ascii=False))
     print("Report:", REPORT)
 
 if __name__ == "__main__":
