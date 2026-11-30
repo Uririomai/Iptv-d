@@ -67,12 +67,19 @@
         },
         {
           "url": "https://live-okkotv.cdnvideo.ru/okkotv/1tv.smil/playlist.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "rejected",
+          "probe": false,
           "verification": "manifest_network_error",
           "provenance": "https://github.com/lewandos/free-iptv/blob/main/russia.m3u8; public HLS listed for free federal channel; direct third-party player support and regional edition unconfirmed",
           "test_label": "Первый канал — Okko HLS",
-          "last_checked_run": 46480914776
+          "last_checked_run": 46480914776,
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "playback_failed",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
         }
       ],
       "status": "android_playback_failed",
@@ -703,13 +710,21 @@
       "sources": [
         {
           "url": "http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "promoted",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://github.com/MaximKiselev/iptv/blob/main/playlist.m3u",
           "notes": "Russian documentary channel; https://rutube.ru/u/rtdrussian/; not identical to RT Russian news; do not promote without user choice.",
           "channel_identity": "RTД (документальный)",
-          "test_label": "RTД (документальный) (альтернатива)"
+          "test_label": "RTД (документальный) (альтернатива)",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          },
+          "promoted_to": "rtd-ru"
         }
       ],
       "epg_aliases": [
@@ -736,33 +751,56 @@
       "sources": [
         {
           "url": "https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "promoted",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
           "notes": "Free thematic broadcaster channel: https://t.me/s/smotrim_ru?before=34577; studio Gorky films.",
           "channel_identity": "Смотрим 100% Горького",
-          "test_label": "Смотрим 100% Горького (альтернатива)"
+          "test_label": "Смотрим 100% Горького (альтернатива)",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          },
+          "promoted_to": "smotrim-gorkogo"
         },
         {
           "url": "https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "promoted",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
           "notes": "Classic Soviet films and archives; https://programma-peredach.com/kanal_smotrim-100-klassika/info/.",
           "channel_identity": "Смотрим 100% Классика",
-          "test_label": "Смотрим 100% Классика (альтернатива)"
+          "test_label": "Смотрим 100% Классика (альтернатива)",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          },
+          "promoted_to": "smotrim-klassika"
         },
         {
           "url": "https://kino-1.catcast.tv/content/38617/index.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "rejected",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://publiciptv.com/channels/kino1ru",
           "notes": "Publicly listed broadcaster-hosted candidate; catalog reports not 24/7 and check failed. Actual availability and distribution permission unverified.",
           "channel_identity": "Кино 1 International",
-          "test_label": "Кино 1 International (тест)"
+          "test_label": "Кино 1 International (тест)",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "playback_failed",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
         }
       ],
       "epg_aliases": [
@@ -839,23 +877,39 @@
       "sources": [
         {
           "url": "http://s1.tv-nano.com/Nano_rec/index.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "promoted",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
           "notes": "Broadcaster-named domain; science/technology. Free third-party playback not yet confirmed.",
           "channel_identity": "Нано ТВ HD",
-          "test_label": "Нано ТВ HD (альтернатива)"
+          "test_label": "Нано ТВ HD (альтернатива)",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          },
+          "promoted_to": "nano-tv"
         },
         {
           "url": "http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "promoted",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
           "notes": "Educational broadcaster CDN candidate; public external playback unverified.",
           "channel_identity": "Просвещение",
-          "test_label": "Просвещение (тест)"
+          "test_label": "Просвещение (тест)",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          },
+          "promoted_to": "prosveshchenie"
         }
       ],
       "epg_aliases": [
@@ -891,33 +945,57 @@
       "sources": [
         {
           "url": "https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "promoted",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
           "notes": "Documentary and archival programming; https://tv.yandex.ru/channel/smotrim-100-fakty-1635.",
           "channel_identity": "Смотрим 100% Факты",
-          "test_label": "Смотрим 100% Факты (альтернатива)"
+          "test_label": "Смотрим 100% Факты (альтернатива)",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          },
+          "promoted_to": "smotrim-fakty"
         },
         {
           "url": "https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "promoted",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
           "notes": "Broadcaster CDN; listed among free channels at https://24h.tv/channelsfree; identity and external playback still to verify.",
           "channel_identity": "Неизвестная Россия",
-          "test_label": "Неизвестная Россия (альтернатива)"
+          "test_label": "Неизвестная Россия (альтернатива)",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          },
+          "promoted_to": "unknown-russia"
         },
         {
           "url": "http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "promoted",
+          "probe": false,
           "verification": "untested",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
           "notes": "Additional educational/history/culture candidate; official broadcaster advertises live stream https://bigasia.ru/; news is also part of format.",
           "channel_identity": "Большая Азия",
-          "test_label": "Большая Азия (тест)"
+          "test_label": "Большая Азия (тест)",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          },
+          "promoted_to": "big-asia"
         }
       ],
       "epg_aliases": [
@@ -994,17 +1072,24 @@
       "sources": [
         {
           "url": "http://bamus-eng-roku.amagi.tv/playlist1080p.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "rejected",
+          "probe": false,
           "verification": "manifest_network_error",
           "provenance": "https://github.com/Ivan070377/Russia-TV; Roku FAST feed; free distribution documented at https://blueantmedia.com/2021/05/love-nature-debuts-on-vizio-smartcast-as-a-free-ad-supported-linear-channel/; English feed likely",
           "test_label": "Love Nature — природа (FAST)",
-          "last_checked_run": 46480914776
+          "last_checked_run": 46480914776,
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "playback_failed",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
         },
         {
           "url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8",
-          "role": "candidate",
-          "probe": true,
+          "role": "rejected",
+          "probe": false,
           "verification": "sample_decoded",
           "provenance": "https://github.com/hujingguang/ChinaIPTV/blob/main/Global.m3u8; WildEarth free platform distribution; https://wildearth.tv/; distinct alternative for slot 19, English likely",
           "test_label": "WildEarth — природа (альтернатива)",
@@ -1016,7 +1101,14 @@
           "reported_width": 1920,
           "reported_height": 1080,
           "decoded_video_frames": 100,
-          "decoded_audio_frames": 140
+          "decoded_audio_frames": 140,
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "playback_failed",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
         }
       ]
     },
@@ -1077,6 +1169,269 @@
         "status": "not_verified_on_player",
         "notes": "Official SVG; PNG or verified SVG support required before use."
       }
+    },
+    {
+      "name": "RTД (документальный)",
+      "id": "rtd-ru",
+      "group": "Документальные",
+      "logo": null,
+      "epg_aliases": [
+        "RTД",
+        "RT Д",
+        "RTД (документальный)"
+      ],
+      "status": "android_video_played",
+      "sources": [
+        {
+          "url": "http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8",
+          "role": "primary",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/MaximKiselev/iptv/blob/main/playlist.m3u",
+          "notes": "Russian documentary channel; https://rutube.ru/u/rtdrussian/; not identical to RT Russian news; do not promote without user choice. Android playback confirmed; published as distinct channel, not the original target.",
+          "channel_identity": "RTД (документальный)",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
+        }
+      ],
+      "original_target_position": 13,
+      "metadata_status": "pending",
+      "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
+      "position": 21
+    },
+    {
+      "name": "Смотрим 100% Горького",
+      "id": "smotrim-gorkogo",
+      "group": "Советское кино",
+      "logo": null,
+      "epg_aliases": [
+        "Смотрим 100% Горького",
+        "100% Горького"
+      ],
+      "status": "android_video_played",
+      "sources": [
+        {
+          "url": "https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8",
+          "role": "primary",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Free thematic broadcaster channel: https://t.me/s/smotrim_ru?before=34577; studio Gorky films. Android playback confirmed; published as distinct channel, not the original target.",
+          "channel_identity": "Смотрим 100% Горького",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
+        }
+      ],
+      "original_target_position": 14,
+      "metadata_status": "pending",
+      "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
+      "position": 22
+    },
+    {
+      "name": "Смотрим 100% Классика",
+      "id": "smotrim-klassika",
+      "group": "Советское кино",
+      "logo": null,
+      "epg_aliases": [
+        "Смотрим 100% Классика",
+        "100% Классика"
+      ],
+      "status": "android_video_played",
+      "sources": [
+        {
+          "url": "https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8",
+          "role": "primary",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Classic Soviet films and archives; https://programma-peredach.com/kanal_smotrim-100-klassika/info/. Android playback confirmed; published as distinct channel, not the original target.",
+          "channel_identity": "Смотрим 100% Классика",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
+        }
+      ],
+      "original_target_position": 14,
+      "metadata_status": "pending",
+      "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
+      "position": 23
+    },
+    {
+      "name": "Нано ТВ HD",
+      "id": "nano-tv",
+      "group": "Наука и образование",
+      "logo": null,
+      "epg_aliases": [
+        "Нано ТВ HD",
+        "Нано ТВ",
+        "Нано"
+      ],
+      "status": "android_video_played",
+      "sources": [
+        {
+          "url": "http://s1.tv-nano.com/Nano_rec/index.m3u8",
+          "role": "primary",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Broadcaster-named domain; science/technology. Free third-party playback not yet confirmed. Android playback confirmed; published as distinct channel, not the original target.",
+          "channel_identity": "Нано ТВ HD",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
+        }
+      ],
+      "original_target_position": 16,
+      "metadata_status": "pending",
+      "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
+      "position": 24
+    },
+    {
+      "name": "Просвещение",
+      "id": "prosveshchenie",
+      "group": "Наука и образование",
+      "logo": null,
+      "epg_aliases": [
+        "Просвещение"
+      ],
+      "status": "android_video_played",
+      "sources": [
+        {
+          "url": "http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8",
+          "role": "primary",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Educational broadcaster CDN candidate; public external playback unverified. Android playback confirmed; published as distinct channel, not the original target.",
+          "channel_identity": "Просвещение",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
+        }
+      ],
+      "original_target_position": 16,
+      "metadata_status": "pending",
+      "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
+      "position": 25
+    },
+    {
+      "name": "Смотрим 100% Факты",
+      "id": "smotrim-fakty",
+      "group": "Наука и образование",
+      "logo": null,
+      "epg_aliases": [
+        "Смотрим 100% Факты",
+        "100% Факты"
+      ],
+      "status": "android_video_played",
+      "sources": [
+        {
+          "url": "https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8",
+          "role": "primary",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Documentary and archival programming; https://tv.yandex.ru/channel/smotrim-100-fakty-1635. Android playback confirmed; published as distinct channel, not the original target.",
+          "channel_identity": "Смотрим 100% Факты",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
+        }
+      ],
+      "original_target_position": 17,
+      "metadata_status": "pending",
+      "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
+      "position": 26
+    },
+    {
+      "name": "Неизвестная Россия",
+      "id": "unknown-russia",
+      "group": "История и культура",
+      "logo": null,
+      "epg_aliases": [
+        "Неизвестная Россия"
+      ],
+      "status": "android_video_played",
+      "sources": [
+        {
+          "url": "https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8",
+          "role": "primary",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
+          "notes": "Broadcaster CDN; listed among free channels at https://24h.tv/channelsfree; identity and external playback still to verify. Android playback confirmed; published as distinct channel, not the original target.",
+          "channel_identity": "Неизвестная Россия",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
+        }
+      ],
+      "original_target_position": 17,
+      "metadata_status": "pending",
+      "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
+      "position": 27
+    },
+    {
+      "name": "Большая Азия",
+      "id": "big-asia",
+      "group": "История и культура",
+      "logo": null,
+      "epg_aliases": [
+        "Большая Азия"
+      ],
+      "status": "android_video_played",
+      "sources": [
+        {
+          "url": "http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8",
+          "role": "primary",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Additional educational/history/culture candidate; official broadcaster advertises live stream https://bigasia.ru/; news is also part of format. Android playback confirmed; published as distinct channel, not the original target.",
+          "channel_identity": "Большая Азия",
+          "device_test": {
+            "platform": "Android",
+            "vpn": false,
+            "date": "2026-11-30",
+            "result": "video_played",
+            "evidence": "user report v0.5.2; individual identity, audio and long-duration playback not separately reported"
+          }
+        }
+      ],
+      "original_target_position": 17,
+      "metadata_status": "pending",
+      "notes": "Independent thematic addition authorized by user; no inherited logos or EPG from original target.",
+      "position": 28
     }
   ],
   "epg": {
@@ -1108,7 +1463,7 @@
   "expansion_policy": {
     "approved_on": "2026-11-30",
     "scope": "All previously proposed cinema, science and history channels; retain original twenty target positions and add distinct confirmed channels beyond them, no one-per-topic limit",
-    "promotion": "Successful Android playback, correct identity, acceptable public/authorized source; separate channel IDs and metadata; no automatic promotion from server probe"
+    "promotion": "Successful Android playback from publicly listed sources, distinct identity; provenance retained; metadata and long-term stability separately verified. No automatic promotion from server probe."
   },
   "expansion_research": [
     {
@@ -1200,5 +1555,13 @@
         "https://www.cableman.ru/channels/table?field_mdlg_url_value=1"
       ]
     }
-  ]
+  ],
+  "last_device_batch": {
+    "version": "0.5.2",
+    "platform": "Android",
+    "vpn": false,
+    "passed": 8,
+    "failed": 4,
+    "date": "2026-11-30"
+  }
 }

@@ -10,8 +10,9 @@ parser.add_argument("--write", action="store_true", help="Explicitly replace pla
 args = parser.parse_args()
 cfg = json.loads((root / "channels.json").read_text(encoding="utf-8"))
 channels = cfg["channels"]
-assert [c["position"] for c in channels] == list(range(1, 21))
-assert len({c["id"] for c in channels}) == 20
+assert len(channels) >= 20
+assert [c["position"] for c in channels] == list(range(1, len(channels) + 1))
+assert len({c["id"] for c in channels}) == len(channels)
 mode = cfg.get("playlist_format", "extended")
 lines = ['#EXTM3U url-tvg="' + cfg["epg"]["url"] + '"' if mode == "extended_xmltv" else "#EXTM3U"]
 for c in channels:
@@ -29,6 +30,8 @@ for c in channels:
         line += ' tvg-id="' + c["id"] + '"'
         if c["logo"]:
             line += ' tvg-logo="' + c["logo"] + '"'
+    if mode != "minimal" and c.get("group"):
+        line += ' group-title="' + c["group"] + '"'
     lines.extend([line + "," + c["name"], primary[0]["url"]])
 output = "\n".join(lines) + "\n"
 path = root / cfg["playlist"]
