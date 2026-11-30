@@ -7,12 +7,18 @@ http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
 https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 #EXTINF:-1,Смотрим 100% Классика (альтернатива)
 https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
+#EXTINF:-1,Кино 1 International (тест)
+https://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1,Нано ТВ HD (альтернатива)
 http://s1.tv-nano.com/Nano_rec/index.m3u8
+#EXTINF:-1,Просвещение (тест)
+http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1,Смотрим 100% Факты (альтернатива)
 https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
 #EXTINF:-1,Неизвестная Россия (альтернатива)
 https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
+#EXTINF:-1,Большая Азия (тест)
+http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
 #EXTINF:-1,Love Nature — природа (FAST)
 http://bamus-eng-roku.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1,WildEarth — природа (альтернатива)

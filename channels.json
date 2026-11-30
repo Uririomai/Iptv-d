@@ -753,6 +753,16 @@
           "notes": "Classic Soviet films and archives; https://programma-peredach.com/kanal_smotrim-100-klassika/info/.",
           "channel_identity": "Смотрим 100% Классика",
           "test_label": "Смотрим 100% Классика (альтернатива)"
+        },
+        {
+          "url": "https://kino-1.catcast.tv/content/38617/index.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://publiciptv.com/channels/kino1ru",
+          "notes": "Publicly listed broadcaster-hosted candidate; catalog reports not 24/7 and check failed. Actual availability and distribution permission unverified.",
+          "channel_identity": "Кино 1 International",
+          "test_label": "Кино 1 International (тест)"
         }
       ],
       "epg_aliases": [
@@ -836,6 +846,16 @@
           "notes": "Broadcaster-named domain; science/technology. Free third-party playback not yet confirmed.",
           "channel_identity": "Нано ТВ HD",
           "test_label": "Нано ТВ HD (альтернатива)"
+        },
+        {
+          "url": "http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Educational broadcaster CDN candidate; public external playback unverified.",
+          "channel_identity": "Просвещение",
+          "test_label": "Просвещение (тест)"
         }
       ],
       "epg_aliases": [
@@ -888,6 +908,16 @@
           "notes": "Broadcaster CDN; listed among free channels at https://24h.tv/channelsfree; identity and external playback still to verify.",
           "channel_identity": "Неизвестная Россия",
           "test_label": "Неизвестная Россия (альтернатива)"
+        },
+        {
+          "url": "http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8",
+          "role": "candidate",
+          "probe": true,
+          "verification": "untested",
+          "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+          "notes": "Additional educational/history/culture candidate; official broadcaster advertises live stream https://bigasia.ru/; news is also part of format.",
+          "channel_identity": "Большая Азия",
+          "test_label": "Большая Азия (тест)"
         }
       ],
       "epg_aliases": [
@@ -1074,5 +1104,101 @@
     "date": "2026-11-30",
     "result": "main extended_xmltv playlist loaded"
   },
-  "test_playlist": "diagnostics/new-channels.m3u"
+  "test_playlist": "diagnostics/new-channels.m3u",
+  "expansion_policy": {
+    "approved_on": "2026-11-30",
+    "scope": "All previously proposed cinema, science and history channels; retain original twenty target positions and add distinct confirmed channels beyond them, no one-per-topic limit",
+    "promotion": "Successful Android playback, correct identity, acceptable public/authorized source; separate channel IDs and metadata; no automatic promotion from server probe"
+  },
+  "expansion_research": [
+    {
+      "name": "Советское кино",
+      "category": "cinema",
+      "status": "web_offer_no_verified_direct_stream",
+      "pages": [
+        "https://24h.tv/channels/kino",
+        "https://federal.tv/",
+        "https://www.cableman.ru/channels/table"
+      ],
+      "notes": "Free web offers found, paid distribution also listed; no confirmed public standalone M3U."
+    },
+    {
+      "name": "Ретро",
+      "category": "cinema",
+      "status": "subscription_no_public_stream",
+      "pages": [
+        "https://www.cableman.ru/channels/table?tv_company=Viacom"
+      ]
+    },
+    {
+      "name": "Родное кино",
+      "category": "cinema",
+      "status": "subscription_no_public_stream",
+      "pages": [
+        "https://www.cableman.ru/channels/table/all"
+      ]
+    },
+    {
+      "name": "Первый космический",
+      "category": "science",
+      "status": "web_offer_no_verified_direct_stream",
+      "pages": [
+        "https://uzvision.tv/en/channel/pervyy-kosmicheskiy",
+        "https://www.tricolor.ru/channels/pervyy-kosmicheskiy-hd/"
+      ]
+    },
+    {
+      "name": "Тайны Галактики",
+      "category": "science",
+      "status": "web_offer_no_verified_direct_stream",
+      "pages": [
+        "https://24h.tv/channels",
+        "https://www.cableman.ru/channels/table?field_mdlg_url_value=1"
+      ]
+    },
+    {
+      "name": "Док",
+      "category": "science",
+      "status": "subscription_no_public_stream",
+      "pages": [
+        "https://limehd.tv/channel/hochu_znat",
+        "https://wink.ru/tv/dok"
+      ]
+    },
+    {
+      "name": "365 дней ТВ",
+      "category": "history",
+      "status": "subscription_no_public_stream",
+      "pages": [
+        "https://ntvplus.ru/channels/",
+        "https://www.cableman.ru/channels/table?field_mdlg_url_value=1"
+      ]
+    },
+    {
+      "name": "viju History",
+      "category": "history",
+      "status": "subscription_no_public_stream",
+      "pages": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u",
+        "https://ntvplus.ru/channels/"
+      ]
+    },
+    {
+      "name": "День Победы",
+      "category": "history",
+      "status": "subscription_no_public_stream",
+      "pages": [
+        "https://www.cableman.ru/channels/table/all"
+      ]
+    },
+    {
+      "name": "Звезда Плюс",
+      "category": "history",
+      "status": "subscription_no_public_stream",
+      "pages": [
+        "https://ntvplus.ru/channels/",
+        "https://www.cableman.ru/channels/table?field_mdlg_url_value=1"
+      ]
+    }
+  ]
 }
