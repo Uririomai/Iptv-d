@@ -152,14 +152,14 @@ def main():
     result = {"checked_at": datetime.datetime.now(datetime.timezone.utc).isoformat(), "logos": logos}
     if args.epg:
         try:
-            result["epg"] = epg()
+            result["epg"] = alternate_epg() if CONFIG["epg"].get("alternate", {}).get("url") == CONFIG["epg"]["url"] else epg()
         except Exception as e:
             result["epg"] = {"status": "error", "error": str(e)[:200]}
     else:
         result["epg"] = {"status": "skipped_weekly_limit"}
     if args.epg:
         result["regional_epg"] = regional_epg()
-    if args.epg and CONFIG["epg"].get("alternate"):
+    if args.epg and CONFIG["epg"].get("alternate") and CONFIG["epg"]["alternate"]["url"] != CONFIG["epg"]["url"]:
         try:
             result["alternate_epg"] = alternate_epg()
         except Exception as e:

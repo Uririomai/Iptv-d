@@ -164,8 +164,18 @@
       "epg_alternate_mapping": {
         "id": "pervy",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
+        "status": "programmes_found",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 72
+      },
+      "epg_mapping": {
+        "id": "pervy",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified. Time-zone edition of stream unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 72
       }
     },
     {
@@ -235,18 +245,20 @@
         "run": 46474185586,
         "visual_identity": "not_verified"
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "rossia1-pl2",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "no_programmes",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 0
+      },
+      "epg_previous_mapping": {
         "id": "438",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "MSK+2 matching name; compare actual programme"
-      },
-      "epg_alternate_mapping": {
-        "id": "rossia1-pl2",
-        "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
       }
     },
     {
@@ -326,18 +338,28 @@
         "run": 46474185586,
         "visual_identity": "not_verified"
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "rossia-24",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 209
+      },
+      "epg_previous_mapping": {
         "id": "446",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "rossia-24",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 209
       }
     },
     {
@@ -414,18 +436,20 @@
         "run": 46474185586,
         "visual_identity": "not_verified"
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "ren-tv",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "no_programmes",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 0
+      },
+      "epg_previous_mapping": {
         "id": "401",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
-      },
-      "epg_alternate_mapping": {
-        "id": "ren-tv",
-        "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
       }
     },
     {
@@ -461,18 +485,28 @@
         "run": 46474185586,
         "visual_identity": "not_verified"
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "izvestia",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 594
+      },
+      "epg_previous_mapping": {
         "id": "497",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "izvestia",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 594
       }
     },
     {
@@ -507,18 +541,20 @@
         "run": 46474185586,
         "visual_identity": "not_verified"
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "zvezda",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "no_programmes",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 0
+      },
+      "epg_previous_mapping": {
         "id": "105",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
-      },
-      "epg_alternate_mapping": {
-        "id": "zvezda",
-        "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
       }
     },
     {
@@ -554,18 +590,28 @@
         "run": 46474185586,
         "visual_identity": "not_verified"
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "tvcentr",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 83
+      },
+      "epg_previous_mapping": {
         "id": "457",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "tvcentr",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 83
       }
     },
     {
@@ -601,18 +647,28 @@
         "run": 46474185586,
         "visual_identity": "not_verified"
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "mir",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 79
+      },
+      "epg_previous_mapping": {
         "id": "460",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "mir",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 79
       }
     },
     {
@@ -659,8 +715,18 @@
       "epg_alternate_mapping": {
         "id": "otv-chelyabinsk",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
+        "status": "programmes_found",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 112
+      },
+      "epg_mapping": {
+        "id": "otv-chelyabinsk",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 112
       }
     },
     {
@@ -695,18 +761,28 @@
         "run": 46474185586,
         "visual_identity": "not_verified"
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "rbk",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 168
+      },
+      "epg_previous_mapping": {
         "id": "486",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "rbk",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 168
       }
     },
     {
@@ -741,18 +817,20 @@
         "run": 46474185586,
         "visual_identity": "not_verified"
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "moskva-24",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "no_programmes",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 0
+      },
+      "epg_previous_mapping": {
         "id": "487",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
-      },
-      "epg_alternate_mapping": {
-        "id": "moskva-24",
-        "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
       }
     },
     {
@@ -821,18 +899,28 @@
         "run": 46474185586,
         "visual_identity": "not_verified"
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "360-podmoskovie",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 159
+      },
+      "epg_previous_mapping": {
         "id": "474",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "HD label; multiple 360 variants, compare programme"
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "360-podmoskovie",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 159
       }
     },
     {
@@ -1099,18 +1187,28 @@
         "run": 46474185586,
         "visual_identity": "not_verified"
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "kultura",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown.",
+        "last_audit_run": 46714348284,
+        "programmes": 82
+      },
+      "epg_previous_mapping": {
         "id": "269",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "kultura",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "Catalog ID candidate; exact match and current programmes to be audited. First channel timezone edition unknown."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 82
       }
     },
     {
@@ -1496,13 +1594,6 @@
         "Матч ТВ HD",
         "МАТЧ!"
       ],
-      "epg_mapping": {
-        "id": "189",
-        "status": "candidate",
-        "date": "2026-11-30",
-        "source": "epg.today",
-        "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
-      },
       "logo_candidate": {
         "url": "https://promo.matchtv.ru/img/brandbook/logo-match.svg",
         "page": "https://promo.matchtv.ru/brandbook",
@@ -1518,10 +1609,27 @@
       "epg_alternate_mapping": {
         "id": "match-tv",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+        "status": "programmes_found",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 58
       },
-      "metadata_status": "logo_and_epg_id_configured"
+      "metadata_status": "logo_and_epg_id_configured",
+      "epg_previous_mapping": {
+        "id": "189",
+        "status": "candidate",
+        "date": "2026-11-30",
+        "source": "epg.today",
+        "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
+      },
+      "epg_mapping": {
+        "id": "match-tv",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 58
+      }
     },
     {
       "name": "RTД (документальный)",
@@ -1563,18 +1671,28 @@
         "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
         "notes": "Logo selected by channel name; device display not yet verified."
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "rtd-ru",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 136
+      },
+      "epg_previous_mapping": {
         "id": "493",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "rtd-ru",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 136
       }
     },
     {
@@ -1618,8 +1736,18 @@
       "epg_alternate_mapping": {
         "id": "smotrim-100-gorkogo",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+        "status": "programmes_found",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 41
+      },
+      "epg_mapping": {
+        "id": "smotrim-100-gorkogo",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 41
       }
     },
     {
@@ -1663,8 +1791,18 @@
       "epg_alternate_mapping": {
         "id": "smotrim-100-klassika",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+        "status": "programmes_found",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 24
+      },
+      "epg_mapping": {
+        "id": "smotrim-100-klassika",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 24
       }
     },
     {
@@ -1707,18 +1845,28 @@
         "provenance": "https://github.com/kilirushi/iptv/blob/master/cate/documentary.m3u",
         "notes": "Logo selected by channel name; device display not yet verified."
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "nano-hd",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 112
+      },
+      "epg_previous_mapping": {
         "id": "285",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "nano-hd",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 112
       }
     },
     {
@@ -1758,18 +1906,28 @@
         "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
         "notes": "Logo selected by channel name; device display not yet verified."
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "prosveschenie",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 125
+      },
+      "epg_previous_mapping": {
         "id": "344",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "prosveschenie",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 125
       }
     },
     {
@@ -1813,8 +1971,18 @@
       "epg_alternate_mapping": {
         "id": "smotrim-100-fakty",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+        "status": "programmes_found",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 49
+      },
+      "epg_mapping": {
+        "id": "smotrim-100-fakty",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 49
       }
     },
     {
@@ -1857,8 +2025,18 @@
       "epg_alternate_mapping": {
         "id": "neizvestnaya-rosia",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+        "status": "programmes_found",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 88
+      },
+      "epg_mapping": {
+        "id": "neizvestnaya-rosia",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 88
       }
     },
     {
@@ -1898,18 +2076,28 @@
         "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
         "notes": "Logo selected by channel name; device display not yet verified."
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "bolshaya-azia",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 196
+      },
+      "epg_previous_mapping": {
         "id": "291",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "bolshaya-azia",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 196
       }
     },
     {
@@ -1954,18 +2142,28 @@
         "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
         "notes": "Logo selected by channel name; device display not yet verified."
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "sovkino",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 48
+      },
+      "epg_previous_mapping": {
         "id": "71",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "sovkino",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 48
       }
     },
     {
@@ -2011,29 +2209,39 @@
         "provenance": "https://epg.iptvx.one/ and https://github.com/tsavkisi55/iptv-/blob/main/myiptv.m3u",
         "notes": "Logo selected by channel name; device display not yet verified."
       },
-      "epg_mapping": {
+      "epg_alternate_mapping": {
+        "id": "neizvestnaya-planeta",
+        "source": "https://epgx.net/epg.xml.gz",
+        "status": "programmes_found",
+        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 112
+      },
+      "epg_previous_mapping": {
         "id": "505",
         "status": "candidate",
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_alternate_mapping": {
+      "epg_mapping": {
         "id": "neizvestnaya-planeta",
         "source": "https://epgx.net/epg.xml.gz",
-        "status": "candidate",
-        "notes": "IPTVX catalog identifier, free XML feed coverage not yet verified."
+        "status": "programmes_found",
+        "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
+        "last_audit_run": 46714348284,
+        "programmes": 112
       }
     }
   ],
   "epg": {
-    "url": "https://epg.today/free/rucis.xml.gz",
-    "status": "device_display_confirmed_mapping_partial",
+    "url": "https://epgx.net/epg.xml.gz",
+    "status": "server_verified_partial_player_pending",
     "refresh": "weekly",
     "timezone": "source UTC; use Asia/Yekaterinburg on player; no global tvg-shift",
-    "source_page": "https://epg.today/free?lang=ru",
-    "checked_at": "2026-11-30",
-    "notes": "XMLTV parsed in Actions run 46474185586; missing exact name candidates for First, OTV and RT. Do not assign other regional schedules. No global shift.",
+    "source_page": "https://epgx.net/channels",
+    "checked_at": "2026-12-01",
+    "notes": "EPGX source checked 2026-12-01. 20 channels have programmes, 4 without programmes or matching ID: Russia 1 +2, REN TV, Zvezda, Moscow 24. Previous epg.today mappings archived. No global shift. First channel region not established.",
     "device_test": {
       "platform": "Android",
       "date": "2026-11-30",
@@ -2041,12 +2249,14 @@
     },
     "alternate": {
       "url": "https://epgx.net/epg.xml.gz",
-      "status": "audit_size_limit",
+      "status": "parsed",
       "source_page": "https://epg.iptvx.one/id/prosveschenie",
       "notes": "IPTVX announces migration to epgx; free feed coverage and player compatibility not yet verified.",
       "last_audit": {
-        "run": 46713627253,
-        "result": "response too large (local 24 MB compressed cap), not provider rate-limit"
+        "run": 46714348284,
+        "result": "parsed",
+        "coverage": 20,
+        "total": 24
       }
     },
     "last_metadata_report": {
@@ -2061,7 +2271,8 @@
       "date": "2026-12-01",
       "provider_rule": "One download per IP address per region per week; https://epg.today/free",
       "action": "Do not repeatedly request original provider. Test independently published EPGX free feed."
-    }
+    },
+    "previous_url": "https://epg.today/free/rucis.xml.gz"
   },
   "playlist_format": "extended_xmltv",
   "logo_device_test": {
