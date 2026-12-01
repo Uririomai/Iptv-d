@@ -2249,14 +2249,14 @@
         "NASA Plus"
       ],
       "metadata_status": "logo_candidate_epg_pending",
-      "status": "server_sample_decoded",
+      "status": "removed_user_language",
       "official_page": "https://plus.nasa.gov/",
       "notes": "User selected this exact channel. Free FAST feed documented by NASA; third-party device compatibility, territory availability and long-term stability not established. English-language programming expected.",
       "sources": [
         {
           "url": "https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-east-1.amazonaws.com/v1/channel/NASAPrime/NASAPlus.m3u8",
-          "role": "primary",
-          "probe": true,
+          "role": "rejected",
+          "probe": false,
           "verification": "sample_decoded",
           "provenance": "https://github.com/akiralereal/iptv/blob/main/IPTV-overseas.m3u; https://www.nasa.gov/news-release/nasa-live-coverage-original-content-now-streaming-on-prime-video/; free FAST, no credentials; actual availability unverified",
           "last_checked_run": 46718221399,
@@ -2266,23 +2266,29 @@
           "reported_width": 1920,
           "reported_height": 1080,
           "decoded_video_frames": 647,
-          "decoded_audio_frames": 893
+          "decoded_audio_frames": 893,
+          "device_test": {
+            "result": "rejected_english_language",
+            "date": "2026-12-01",
+            "evidence": "user request to remove NASA+"
+          }
         }
       ]
     }
   ],
   "epg": {
     "url": "https://epgx.net/epg.xml.gz",
-    "status": "server_verified_partial_player_pending",
+    "status": "player_timeout_reported",
     "refresh": "weekly",
     "timezone": "source UTC; use Asia/Yekaterinburg on player; no global tvg-shift",
     "source_page": "https://epgx.net/channels",
     "checked_at": "2026-12-01",
     "notes": "EPGX source checked 2026-12-01. 20 channels have programmes, 4 without programmes or matching ID: Russia 1 +2, REN TV, Zvezda, Moscow 24. Previous epg.today mappings archived. No global shift. First channel region not established.",
     "device_test": {
-      "platform": "Android",
-      "date": "2026-11-30",
-      "result": "EPG displayed in main v0.4.1 and diagnostic playlist; individual programme alignment not verified"
+      "platform": "TiviMate",
+      "date": "2026-12-01",
+      "result": "timeout",
+      "source": "https://epgx.net/epg.xml.gz"
     },
     "alternate": {
       "url": "https://epgx.net/epg.xml.gz",

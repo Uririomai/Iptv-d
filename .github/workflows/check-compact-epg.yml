@@ -1,0 +1,21 @@
+name: Compact EPG audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/audit_compact_epg.py'
+      - '.github/workflows/check-compact-epg.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m scripts.audit_compact_epg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compact-epg-audit
+          path: reports/compact-epg.json
