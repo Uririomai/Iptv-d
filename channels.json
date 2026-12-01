@@ -2232,6 +2232,43 @@
         "last_audit_run": 46714348284,
         "programmes": 112
       }
+    },
+    {
+      "position": 31,
+      "name": "NASA+",
+      "id": "nasa-plus",
+      "group": "Космос и наука",
+      "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA%20%2B%20logo.png",
+      "logo_check": {
+        "status": "candidate",
+        "source": "https://commons.wikimedia.org/wiki/File:NASA_%2B_logo.png",
+        "notes": "PNG logo listed; image delivery and player display not verified."
+      },
+      "epg_aliases": [
+        "NASA+",
+        "NASA Plus"
+      ],
+      "metadata_status": "logo_candidate_epg_pending",
+      "status": "server_sample_decoded",
+      "official_page": "https://plus.nasa.gov/",
+      "notes": "User selected this exact channel. Free FAST feed documented by NASA; third-party device compatibility, territory availability and long-term stability not established. English-language programming expected.",
+      "sources": [
+        {
+          "url": "https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-east-1.amazonaws.com/v1/channel/NASAPrime/NASAPlus.m3u8",
+          "role": "primary",
+          "probe": true,
+          "verification": "sample_decoded",
+          "provenance": "https://github.com/akiralereal/iptv/blob/main/IPTV-overseas.m3u; https://www.nasa.gov/news-release/nasa-live-coverage-original-content-now-streaming-on-prime-video/; free FAST, no credentials; actual availability unverified",
+          "last_checked_run": 46718221399,
+          "http_status": 200,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "reported_width": 1920,
+          "reported_height": 1080,
+          "decoded_video_frames": 647,
+          "decoded_audio_frames": 893
+        }
+      ]
     }
   ],
   "epg": {

@@ -29,7 +29,7 @@
     [
       "NASA+",
       "https://plus.nasa.gov/",
-      "Free FAST candidate submitted for server probe"
+      "Server sample decoded 1080p H264/AAC; approved for primary playlist by user, device playback pending"
     ],
     [
       "Хочу всё знать!",
@@ -58,8 +58,8 @@
     ],
     [
       "Наше кино 24",
-      "https://24h.tv/channelsfree",
-      "Free web offer, no public direct source found"
+      "https://24h.tv/channels/allchannels/fast-nashe-kino",
+      "Free catalog conflicts with channel page subscription prompt; standalone direct source not found"
     ],
     [
       "ANTENNA Советское кино",
@@ -69,7 +69,7 @@
     [
       "Советские мультфильмы",
       "https://24h.tv/channels/detskie",
-      "Subscription there; old publicly listed Yandex feed submitted for probe"
+      "Old publicly listed HLS HTTP403; not added"
     ],
     [
       "ANTENNA История",
@@ -81,5 +81,27 @@
       "https://ntvplus.ru/channel/nostalgiya-58",
       "Subscription distribution; provider streams found but free direct access not established"
     ]
-  ]
+  ],
+  "audit": {
+    "run": 46718221399,
+    "date": "2026-12-01",
+    "results": [
+      {
+        "name": "NASA+",
+        "status": "sample_decoded",
+        "http_status": 200,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "max_width": 1920,
+        "max_height": 1080,
+        "decoded_video_frames": 647,
+        "decoded_audio_frames": 893
+      },
+      {
+        "name": "Советские мультфильмы",
+        "status": "manifest_http_error",
+        "http_status": 403
+      }
+    ]
+  }
 }
