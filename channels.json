@@ -999,41 +999,49 @@
           "url": "https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u; free FAST channels confirmed by broadcaster interview https://www.kinometro.ru/interview/show/name/int_sherozia_03072026",
           "channel_identity": "Смотрим 100% Любовь",
           "test_label": "Смотрим 100% Любовь",
-          "test_batch": "0.5.9"
+          "test_batch": "0.5.9",
+          "last_checked_run": 46713627175,
+          "http_status": 200
         },
         {
           "url": "https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u; free FAST channels confirmed by broadcaster interview https://www.kinometro.ru/interview/show/name/int_sherozia_03072026",
           "channel_identity": "Смотрим 100% Мужское",
           "test_label": "Смотрим 100% Мужское",
-          "test_batch": "0.5.9"
+          "test_batch": "0.5.9",
+          "last_checked_run": 46713627175,
+          "http_status": 200
         },
         {
           "url": "https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u; free FAST channels confirmed by broadcaster interview https://www.kinometro.ru/interview/show/name/int_sherozia_03072026",
           "channel_identity": "Смотрим 100% Детское",
           "test_label": "Смотрим 100% Детское",
-          "test_batch": "0.5.9"
+          "test_batch": "0.5.9",
+          "last_checked_run": 46713627175,
+          "http_status": 200
         },
         {
           "url": "https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8",
           "role": "candidate",
           "probe": true,
-          "verification": "untested",
+          "verification": "sample_decoded",
           "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u; free FAST channels confirmed by broadcaster interview https://www.kinometro.ru/interview/show/name/int_sherozia_03072026",
           "channel_identity": "Смотрим 100% Праздник",
           "test_label": "Смотрим 100% Праздник",
-          "test_batch": "0.5.9"
+          "test_batch": "0.5.9",
+          "last_checked_run": 46713627175,
+          "http_status": 200
         }
       ],
       "epg_aliases": [
@@ -2033,9 +2041,13 @@
     },
     "alternate": {
       "url": "https://epgx.net/epg.xml.gz",
-      "status": "candidate",
+      "status": "audit_size_limit",
       "source_page": "https://epg.iptvx.one/id/prosveschenie",
-      "notes": "IPTVX announces migration to epgx; free feed coverage and player compatibility not yet verified."
+      "notes": "IPTVX announces migration to epgx; free feed coverage and player compatibility not yet verified.",
+      "last_audit": {
+        "run": 46713627253,
+        "result": "response too large (local 24 MB compressed cap), not provider rate-limit"
+      }
     },
     "last_metadata_report": {
       "date": "2026-11-30",

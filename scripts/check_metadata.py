@@ -94,27 +94,50 @@ def regional_epg():
         return {"status": "error", "error": str(e)[:200]}
 
 def alternate_epg():
-    data, mime = fetch(CONFIG["epg"]["alternate"]["url"], 24_000_000)
-    if data.startswith(b"\x1f\x8b"):
-        with gzip.GzipFile(fileobj=io.BytesIO(data)) as gz:
-            data = gz.read(150_000_001)
-    if len(data) > 150_000_000:
-        raise ValueError("XML too large")
-    root = ET.fromstring(data)
-    if root.tag != "tv":
-        raise ValueError("not XMLTV")
-    ids = {x.get("id"): [n.text for n in x.findall("display-name")] for x in root.findall("channel")}
+    # Stream XMLTV instead of keeping a multi-country guide in memory.
+    req = urllib.request.Request(CONFIG["epg"]["alternate"]["url"],
+                                 headers={"User-Agent": "Personal-IPTV-monitor/0.4"})
+    wanted = {c["epg_alternate_mapping"]["id"] for c in CONFIG["channels"]
+              if c.get("epg_alternate_mapping")}
+    names = {}
     counts = collections.Counter()
     last_stop = {}
-    for p in root.findall("programme"):
-        key = p.get("channel")
-        counts[key] += 1
-        stop = p.get("stop", "")
-        if stop:
-            last_stop[key] = max(last_stop.get(key, stop), stop)
+    class LimitedReader:
+        def __init__(self, source, limit):
+            self.source, self.remaining = source, limit
+        def read(self, n=-1):
+            n = min(n if n >= 0 else 65536, 65536, self.remaining + 1)
+            data = self.source.read(n)
+            self.remaining -= len(data)
+            if self.remaining < 0:
+                raise ValueError("decompressed XMLTV exceeds audit limit")
+            return data
+    with urllib.request.urlopen(req, timeout=60) as response:
+        mime = response.headers.get_content_type()
+        with gzip.GzipFile(fileobj=response) as gz:
+            events = ET.iterparse(LimitedReader(gz, 1_000_000_000), events=("start", "end"))
+            _, root = next(events)
+            if root.tag != "tv":
+                raise ValueError("not XMLTV")
+            depth = 1
+            for event, elem in events:
+                if event == "start":
+                    depth += 1
+                    continue
+                if depth == 2:
+                    if elem.tag == "channel" and elem.get("id") in wanted:
+                        names[elem.get("id")] = [n.text for n in elem.findall("display-name")]
+                    elif elem.tag == "programme" and elem.get("channel") in wanted:
+                        key = elem.get("channel")
+                        counts[key] += 1
+                        stop = elem.get("stop", "")
+                        if stop:
+                            last_stop[key] = max(last_stop.get(key, stop), stop)
+                    root.remove(elem)
+                depth -= 1
     return {"status": "parsed", "mime": mime, "channels": [
         {"name": c["name"], "id": c["epg_alternate_mapping"]["id"],
-         "display_names": ids.get(c["epg_alternate_mapping"]["id"], []),
+         "display_names": names.get(c["epg_alternate_mapping"]["id"], []),
          "programmes": counts[c["epg_alternate_mapping"]["id"]],
          "last_stop": last_stop.get(c["epg_alternate_mapping"]["id"])}
         for c in CONFIG["channels"] if c.get("epg_alternate_mapping")

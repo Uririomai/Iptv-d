@@ -1,4 +1,5 @@
 import json
+# Streaming audit; never modify playlist or download the rate-limited primary guide.
 from pathlib import Path
 import scripts.check_metadata as m
 try:
