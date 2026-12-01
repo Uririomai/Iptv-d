@@ -1,0 +1,21 @@
+name: Alternate EPG audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/check-alternate-epg.yml'
+      - 'scripts/audit_alternate_epg.py'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m scripts.audit_alternate_epg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alternate-epg-audit
+          path: reports/alternate-epg.json

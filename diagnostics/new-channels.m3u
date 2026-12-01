@@ -1,3 +1,11 @@
 #EXTM3U
 #EXTINF:-1,Space Live — космос с МКС
 https://d111bsx9oooqoh.cloudfront.net/playlist.m3u8
+#EXTINF:-1,Смотрим 100% Любовь
+https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
+#EXTINF:-1,Смотрим 100% Мужское
+https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
+#EXTINF:-1,Смотрим 100% Детское
+https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+#EXTINF:-1,Смотрим 100% Праздник
+https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
