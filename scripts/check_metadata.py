@@ -39,11 +39,11 @@ def norm(s):
     return " ".join(unicodedata.normalize("NFKC", s).casefold().split())
 
 def epg():
-    data, mime = fetch(CONFIG["epg"]["url"], 12_000_000)
+    data, mime = fetch(CONFIG["epg"]["url"], 24_000_000)
     if data.startswith(b"\x1f\x8b"):
         with gzip.GzipFile(fileobj=io.BytesIO(data)) as gz:
-            data = gz.read(100_000_001)
-    if len(data) > 100_000_000:
+            data = gz.read(200_000_001)
+    if len(data) > 200_000_000:
         raise ValueError("XML too large")
     root = ET.fromstring(data)
     if root.tag != "tv":
@@ -66,7 +66,7 @@ def epg():
         found = []
         for entry in root.findall("channel"):
             names = [e.text or "" for e in entry.findall("display-name")]
-            if entry.get("id") == c["id"] or any(norm(n) in aliases for n in names):
+            if entry.get("id") in (c["id"], c.get("epg_mapping", {}).get("id")) or any(norm(n) in aliases for n in names):
                 key = entry.get("id")
                 found.append({"id": key, "names": names, "programmes": programmes[key],
                               "first_start": first_start.get(key), "last_stop": last_stop.get(key)})
@@ -159,7 +159,7 @@ def main():
         result["epg"] = {"status": "skipped_weekly_limit"}
     if args.epg:
         result["regional_epg"] = regional_epg()
-    if args.epg and CONFIG["epg"].get("alternate") and CONFIG["epg"]["alternate"]["url"] != CONFIG["epg"]["url"]:
+    if args.epg and CONFIG["epg"].get("alternate", {}).get("audit_enabled", True) and CONFIG["epg"].get("alternate") and CONFIG["epg"]["alternate"]["url"] != CONFIG["epg"]["url"]:
         try:
             result["alternate_epg"] = alternate_epg()
         except Exception as e:

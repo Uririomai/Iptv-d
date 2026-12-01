@@ -169,13 +169,21 @@
         "last_audit_run": 46714348284,
         "programmes": 72
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "pervy",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified. Time-zone edition of stream unknown.",
         "last_audit_run": 46714348284,
         "programmes": 72
+      },
+      "epg_mapping": {
+        "id": "6379",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending. Time-zone edition of stream unknown."
       }
     },
     {
@@ -353,13 +361,21 @@
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "rossia-24",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 209
+      },
+      "epg_mapping": {
+        "id": "5960",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -450,6 +466,14 @@
         "date": "2026-11-30",
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
+      },
+      "epg_mapping": {
+        "id": "6295",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -500,13 +524,21 @@
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "izvestia",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 594
+      },
+      "epg_mapping": {
+        "id": "6766",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -605,13 +637,21 @@
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "tvcentr",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 83
+      },
+      "epg_mapping": {
+        "id": "7360",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -662,13 +702,21 @@
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "mir",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 79
+      },
+      "epg_mapping": {
+        "id": "7565",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -720,13 +768,21 @@
         "last_audit_run": 46714348284,
         "programmes": 112
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "otv-chelyabinsk",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 112
+      },
+      "epg_mapping": {
+        "id": "7078",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -776,13 +832,21 @@
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "rbk",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 168
+      },
+      "epg_mapping": {
+        "id": "7674",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -914,13 +978,21 @@
         "source": "epg.today",
         "notes": "HD label; multiple 360 variants, compare programme"
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "360-podmoskovie",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 159
+      },
+      "epg_mapping": {
+        "id": "120259",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -1202,13 +1274,21 @@
         "source": "epg.today",
         "notes": "Name match; actual programme and timezone need validation"
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "kultura",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 82
+      },
+      "epg_mapping": {
+        "id": "6227",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -1622,13 +1702,21 @@
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "match-tv",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 58
+      },
+      "epg_mapping": {
+        "id": "5755",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -1686,13 +1774,21 @@
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "rtd-ru",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 136
+      },
+      "epg_mapping": {
+        "id": "7501",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -1741,13 +1837,21 @@
         "last_audit_run": 46714348284,
         "programmes": 41
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "smotrim-100-gorkogo",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 41
+      },
+      "epg_mapping": {
+        "id": "577662",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -1796,13 +1900,21 @@
         "last_audit_run": 46714348284,
         "programmes": 24
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "smotrim-100-klassika",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 24
+      },
+      "epg_mapping": {
+        "id": "537983",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -1860,13 +1972,21 @@
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "nano-hd",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 112
+      },
+      "epg_mapping": {
+        "id": "6781",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -1921,7 +2041,7 @@
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "prosveschenie",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
@@ -1976,13 +2096,21 @@
         "last_audit_run": 46714348284,
         "programmes": 49
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "smotrim-100-fakty",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 49
+      },
+      "epg_mapping": {
+        "id": "537949",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -2030,13 +2158,21 @@
         "last_audit_run": 46714348284,
         "programmes": 88
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "neizvestnaya-rosia",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 88
+      },
+      "epg_mapping": {
+        "id": "314776",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -2091,13 +2227,21 @@
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "bolshaya-azia",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 196
+      },
+      "epg_mapping": {
+        "id": "7087",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -2157,13 +2301,21 @@
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "sovkino",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 48
+      },
+      "epg_mapping": {
+        "id": "20809",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -2224,13 +2376,21 @@
         "source": "epg.today",
         "notes": "Listed in https://epg.today/c/ru; current programme coverage and time alignment not verified."
       },
-      "epg_mapping": {
+      "epg_epgx_mapping": {
         "id": "neizvestnaya-planeta",
         "source": "https://epgx.net/epg.xml.gz",
         "status": "programmes_found",
         "notes": "EPGX current programmes verified by Actions 46714348284; player display and alignment not yet verified.",
         "last_audit_run": 46714348284,
         "programmes": 112
+      },
+      "epg_mapping": {
+        "id": "6286",
+        "status": "programmes_found",
+        "source": "epg.pw",
+        "date": "2026-12-01",
+        "last_audit_run": 46719993405,
+        "notes": "Current programmes and matching name verified; device loading and schedule alignment pending."
       }
     },
     {
@@ -2277,13 +2437,13 @@
     }
   ],
   "epg": {
-    "url": "https://epgx.net/epg.xml.gz",
-    "status": "player_timeout_reported",
+    "url": "https://epg.pw/xmltv/epg_RU.xml.gz",
+    "status": "server_verified_partial_player_pending",
     "refresh": "weekly",
     "timezone": "source UTC; use Asia/Yekaterinburg on player; no global tvg-shift",
-    "source_page": "https://epgx.net/channels",
+    "source_page": "https://epg.pw/xmltv.html",
     "checked_at": "2026-12-01",
-    "notes": "EPGX source checked 2026-12-01. 20 channels have programmes, 4 without programmes or matching ID: Russia 1 +2, REN TV, Zvezda, Moscow 24. Previous epg.today mappings archived. No global shift. First channel region not established.",
+    "notes": "EPGX timeout reported in TiviMate. EPG.PW RU 16809316 bytes compressed, 137983883 decompressed, 20/24 matched current programmes. Missing: Россия 1, Звезда, Москва 24, Просвещение. Device test pending. No global shift.",
     "device_test": {
       "platform": "TiviMate",
       "date": "2026-12-01",
@@ -2292,7 +2452,7 @@
     },
     "alternate": {
       "url": "https://epgx.net/epg.xml.gz",
-      "status": "parsed",
+      "status": "player_timeout_reported",
       "source_page": "https://epg.iptvx.one/id/prosveschenie",
       "notes": "IPTVX announces migration to epgx; free feed coverage and player compatibility not yet verified.",
       "last_audit": {
@@ -2300,7 +2460,8 @@
         "result": "parsed",
         "coverage": 20,
         "total": 24
-      }
+      },
+      "audit_enabled": false
     },
     "last_metadata_report": {
       "date": "2026-11-30",
@@ -2315,7 +2476,49 @@
       "provider_rule": "One download per IP address per region per week; https://epg.today/free",
       "action": "Do not repeatedly request original provider. Test independently published EPGX free feed."
     },
-    "previous_url": "https://epg.today/free/rucis.xml.gz"
+    "previous_url": "https://epg.today/free/rucis.xml.gz",
+    "previous_epgx_url": "https://epgx.net/epg.xml.gz",
+    "compact_audit": {
+      "run": 46719993405,
+      "selected": "epgpw-ru",
+      "coverage": 20,
+      "total": 24,
+      "compressed_bytes": 16809316,
+      "other_results": [
+        {
+          "source": "epgone-lite",
+          "coverage": 13,
+          "bytes": 10694060
+        },
+        {
+          "source": "epgone-ru",
+          "coverage": 13,
+          "bytes": 24980551
+        },
+        {
+          "source": "freeepg-ru",
+          "coverage": 20,
+          "bytes": 18670753
+        }
+      ]
+    },
+    "secondary_candidates": {
+      "url": "https://epg.one/epg2.xml",
+      "status": "optional_not_configured",
+      "mappings": [
+        {
+          "position": 2,
+          "id": "3000",
+          "name": "Россия 1 +2"
+        },
+        {
+          "position": 11,
+          "id": "334",
+          "name": "Москва 24"
+        }
+      ],
+      "notes": "Verified programmes in light one-day guide; not automatically assigned to avoid multiple downloads."
+    }
   },
   "playlist_format": "extended_xmltv",
   "logo_device_test": {
