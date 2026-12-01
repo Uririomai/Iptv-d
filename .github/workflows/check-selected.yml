@@ -1,0 +1,23 @@
+name: Selected channel audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'research/selected-2026-12-01.json'
+      - '.github/workflows/check-selected.yml'
+      - 'scripts/audit_selected.py'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python3 -m scripts.audit_selected
+      - uses: actions/upload-artifact@v4
+        with:
+          name: selected-channel-audit
+          path: reports/selected-channels.json

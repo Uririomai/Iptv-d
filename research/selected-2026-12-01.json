@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-01",
+  "scope": "Only 13 user-selected channels. No automatic additions, no personal subscription links.",
+  "candidates": [
+    {
+      "name": "NASA+",
+      "url": "https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-east-1.amazonaws.com/v1/channel/NASAPrime/NASAPlus.m3u8",
+      "role": "candidate",
+      "provenance": "https://github.com/akiralereal/iptv/blob/main/IPTV-overseas.m3u; https://www.nasa.gov/news-release/nasa-live-coverage-original-content-now-streaming-on-prime-video/; free FAST, no credentials; actual availability unverified"
+    },
+    {
+      "name": "Советские мультфильмы",
+      "url": "https://strm.yandex.ru/kal/sovmult_supres/sovmult_suores0_169_720p.json/index-v1-a1.m3u8",
+      "role": "candidate",
+      "provenance": "https://gist.github.com/izdatyi/5a55d67c183a5bc5cd15fe5b2ea16905; old public Yandex stream, no credentials, availability unverified"
+    }
+  ],
+  "review": [
+    [
+      "Полёт ТВ",
+      "https://www.cableman.ru/channel/polyot-tv-flight-tv",
+      "Paid distribution, browser viewing advertised; no public standalone HLS established"
+    ],
+    [
+      "Т24",
+      "https://www.cableman.ru/channel/t24",
+      "Paid distribution; listed provider streams not established as freely authorized"
+    ],
+    [
+      "NASA+",
+      "https://plus.nasa.gov/",
+      "Free FAST candidate submitted for server probe"
+    ],
+    [
+      "Хочу всё знать!",
+      "https://tvtema.org/tv/hochu-vse-znat",
+      "Browser viewing advertised, no public direct source"
+    ],
+    [
+      "КАДР Природа",
+      "https://antenna-tv.com/ru/channel/kadr-priroda",
+      "Personal M3U in account, temporary free offer"
+    ],
+    [
+      "Океан HD",
+      "https://www.tricolor.ru/channels/ocean-hd/",
+      "Subscription distribution, no confirmed public standalone source"
+    ],
+    [
+      "Живая Планета",
+      "https://live-planet.tv/",
+      "Officially distributed via paid TV networks"
+    ],
+    [
+      "Советская киноклассика HD",
+      "https://www.tricolor.ru/channels/sovetskaya-kinoklassika-hd/",
+      "Subscription distribution, no confirmed free direct stream"
+    ],
+    [
+      "Наше кино 24",
+      "https://24h.tv/channelsfree",
+      "Free web offer, no public direct source found"
+    ],
+    [
+      "ANTENNA Советское кино",
+      "https://antenna-tv.com/ru/channel/antenna-sovetskoe-kino",
+      "Personal M3U in account, temporary free offer"
+    ],
+    [
+      "Советские мультфильмы",
+      "https://24h.tv/channels/detskie",
+      "Subscription there; old publicly listed Yandex feed submitted for probe"
+    ],
+    [
+      "ANTENNA История",
+      "https://antenna-tv.com/ru/channel/antenna-istoriya",
+      "Personal M3U in account, temporary free offer"
+    ],
+    [
+      "Ностальгия",
+      "https://ntvplus.ru/channel/nostalgiya-58",
+      "Subscription distribution; provider streams found but free direct access not established"
+    ]
+  ]
+}
